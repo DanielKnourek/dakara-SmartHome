@@ -1,0 +1,109 @@
+services:
+  tailscale:
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - NET_ADMIN
+      - NET_RAW
+      - SYS_MODULE
+    cap_drop:
+      - ALL
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 4096M
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    environment:
+      NVIDIA_VISIBLE_DEVICES: void
+      TS_ACCEPT_DNS: 'true'
+      TS_AUTHKEY: "op://Private/em53k5ln4m6nuuortx6fihrzkq/Keys/dakara-stream-vpn auth key"
+      TS_AUTH_ONCE: 'true'
+      TS_EXTRA_ARGS: '--advertise-exit-node=true --reset=false --accept-routes=true'
+      TS_HOSTNAME: dakara-stream
+      TS_ROUTES: 192.168.0.0/23
+      TS_SOCKET: /var/run/tailscale/tailscaled.sock
+      TS_STATE_DIR: /var/lib/tailscale
+      TS_USERSPACE: 'false'
+      TZ: Europe/Prague
+      UMASK: '002'
+      UMASK_SET: '002'
+    group_add:
+      - 568
+    healthcheck:
+      interval: 30s
+      retries: 5
+      start_interval: 2s
+      start_period: 15s
+      test:
+        - CMD
+        - tailscale
+        - status
+      timeout: 5s
+    image: ghcr.io/tailscale/tailscale:v1.98.8
+    network_mode: host
+    platform: linux/amd64
+    privileged: False
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges=true
+    stdin_open: False
+    tmpfs:
+      - /var/run/tailscale:mode=0755
+    tty: False
+    volumes:
+      - bind:
+          create_host_path: False
+          propagation: rprivate
+        read_only: False
+        source: /mnt/ssd-data0/app-data/tailscale
+        target: /var/lib/tailscale
+        type: bind
+volumes: {}
+x-action-required: False
+x-notes: >
+  # Tailscale
+
+
+  ## Security
+
+
+  **Read the following security precautions to ensure that you wish to continue
+  using this application.**
+
+
+  ---
+
+
+  ### Container: [tailscale]
+
+
+  #### Running user/group(s)
+
+
+  - User: unknown
+
+  - Group: unknown
+
+  - Supplementary Groups: apps
+
+
+  #### Passing Host Files, Devices, or Sockets into the Container
+
+
+  - TUN Device (/dev/net/tun) - (Read/Write)
+
+
+  ---
+
+
+  ## Bug Reports and Feature Requests
+
+
+  If you find a bug in this app or have an idea for a new feature, please file
+  an issue at
+
+  https://github.com/truenas/apps
+x-portals: []
