@@ -3,7 +3,7 @@ created: 2026-06-03T21:30:00+02:00
 updated: 2026-06-03T21:30:00+02:00
 tags:
   - task
-status: In progress
+status: Done
 depends_on:
   - "[[Dakara Tasks/write Docs v2 - oracle tunnel/write Docs v2 - oracle tunnel.md|write Docs v2 - oracle tunnel]]"
   - "[[Dakara Tasks/write Docs v2 - Traefik Setup.md|write Docs v2 - Traefik Setup]]"

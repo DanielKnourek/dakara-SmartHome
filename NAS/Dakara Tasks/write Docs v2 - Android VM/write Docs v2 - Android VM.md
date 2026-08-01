@@ -3,7 +3,7 @@ created: 2026-05-27T17:02
 updated: 2026-05-27T17:15
 tags:
   - task
-status: In progress
+status: Graveyard
 depends_on: []
 dependency_completion: 100%
 ---

@@ -3,7 +3,7 @@ created: 2026-05-27T03:40
 updated: 2026-05-27T03:40
 tags:
   - task
-status: In progress
+status: Graveyard
 depends_on:
   - "[[write Docs v2 - openclaw.md|write Docs v2 - openclaw]]"
 dependency_completion: 0%

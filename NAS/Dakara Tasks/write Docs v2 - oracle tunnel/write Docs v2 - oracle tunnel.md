@@ -3,11 +3,10 @@ created: 2024-01-17T18:21
 updated: 2026-05-30T16:20
 tags:
   - task
-status: In progress
+status: Done
 depends_on:
   - "[[Dakara Tasks/write Docs v2 - integratedmc/write Docs v2 - integratedmc.md|write Docs v2 - integratedmc]]"
 dependency_completion: 100%
-
 ---
 ```meta-bind
 INPUT[listSuggester(

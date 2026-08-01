@@ -3,7 +3,7 @@ created: 2026-05-26T22:00
 updated: 2026-05-26T22:00
 tags:
   - task
-status: In progress
+status: Graveyard
 depends_on:
   - "[[write Docs v2 - lldap.md|write Docs v2 - lldap]]"
 dependency_completion: 100%
