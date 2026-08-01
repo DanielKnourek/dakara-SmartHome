@@ -18,10 +18,10 @@ services:
       - /dev/net/tun:/dev/net/tun
     environment:
       NVIDIA_VISIBLE_DEVICES: void
-      TS_ACCEPT_DNS: 'true'
-      TS_AUTHKEY: "op://Private/em53k5ln4m6nuuortx6fihrzkq/Keys/dakara-stream-vpn auth key"
+      TS_ACCEPT_DNS: 'false'
+      TS_AUTHKEY: "{{ op://Private/em53k5ln4m6nuuortx6fihrzkq/Keys/dakara-stream-vpn auth key }}"
       TS_AUTH_ONCE: 'true'
-      TS_EXTRA_ARGS: '--advertise-exit-node=true --reset=false --accept-routes=true'
+      TS_EXTRA_ARGS: '--advertise-exit-node=true --reset=false --accept-routes=false'
       TS_HOSTNAME: dakara-stream
       TS_ROUTES: 192.168.0.0/23
       TS_SOCKET: /var/run/tailscale/tailscaled.sock

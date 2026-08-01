@@ -192,6 +192,7 @@
   },
   "active": "060110414fc949d4",
   "lastOpenFiles": [
+    "Dakara Tasks/write Docs v2 - TailscaleVPN/tailscale-deployment.env.yaml",
     "Dakara Tasks/write Docs v2 - TailscaleVPN/tailscale-deployment.yaml",
     "Dakara Tasks/write Docs v2 - TailscaleVPN/write Docs v2 - TailscaleVPN.md",
     "Dakara Tasks/write Docs v2 - TailscaleVPN",
@@ -207,7 +208,6 @@
     "Dakara Tasks/write Docs v2 - oracle tunnel/frps.toml",
     "Dakara Tasks/write Docs v2 - oracle tunnel/frps-deployment.yaml",
     "Dakara Tasks/write Docs v2 - public access/frps.toml",
-    "Dakara Tasks/write Docs v2 - public access/frps-deployment.yaml",
     "Dakara Tasks/write Docs v2 - integratedmc/write Docs v2 - integratedmc.md",
     "Dakara Tasks/write Docs v2  - playit.gg/write Docs v2  - playit.gg.md",
     "Dakara Tasks/write Docs v2 - openclaw/write Docs v2 - openclaw.md",
