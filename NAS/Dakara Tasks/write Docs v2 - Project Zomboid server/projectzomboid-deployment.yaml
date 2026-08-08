@@ -1,0 +1,112 @@
+services:
+  project-zomboid:
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+    cap_drop:
+      - ALL
+    deploy:
+      resources:
+        limits:
+          cpus: '6'
+          memory: 8192M
+    environment:
+      ADMINPASSWORD: kokos
+      ADMINUSERNAME: admin
+      CACHEDIR: /home/steam/Zomboid
+      DISPLAYNAME: Dakara Project Zomboid Server
+      MAX_MEMORY: 6144m
+      MEMORY: 6144m
+      MIN_MEMORY: 2048m
+      WORKSHOP_IDS: 3461263912;3077900375;2503622437;2686624983;2896041179
+      MOD_IDS: CleanHotBar;ChuckleberryFinnAlertSystem;SkillRecoveryJournal;SleepWithFriends;errorMagnifier
+      PASSWORD: kokos
+      PORT: '16261'
+      PUBLIC: 'false'
+      SERVERNAME: DakaraZomboid
+      STEAMPORT1: '8766'
+      STEAMPORT2: '8767'
+      TZ: Etc/UTC
+      UDPPORT: '16262'
+    group_add:
+      - 568
+    image: danixu86/project-zomboid-dedicated-server:latest
+    platform: linux/amd64
+    ports:
+      - mode: ingress
+        protocol: udp
+        published: 16261
+        target: 16261
+      - mode: ingress
+        protocol: udp
+        published: 16262
+        target: 16262
+      - mode: ingress
+        protocol: udp
+        published: 8766
+        target: 8766
+      - mode: ingress
+        protocol: udp
+        published: 8767
+        target: 8767
+      - mode: ingress
+        protocol: tcp
+        published: 27015
+        target: 27015
+    privileged: False
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges=true
+    stdin_open: False
+    tty: False
+    volumes:
+      - bind:
+          create_host_path: False
+          propagation: rprivate
+        read_only: False
+        source: /mnt/ssd-data1/projectzomboid-server/data
+        target: /home/steam/Zomboid
+        type: bind
+volumes: {}
+x-action-required: False
+x-notes: >
+  # Project Zomboid Server (Danixu)
+
+
+  ## Security
+
+
+  **Read the following security precautions to ensure that you wish to continue
+  using this application.**
+
+
+  ---
+
+
+  ### Container: [project-zomboid]
+
+
+  #### Running user/group(s)
+
+
+  - User: unknown
+
+  - Group: unknown
+
+  - Supplementary Groups: apps
+
+
+  ---
+
+
+  ## Bug Reports and Feature Requests
+
+
+  If you find a bug in this app or have an idea for a new feature, please file
+  an issue at
+
+  https://github.com/truenas/apps
+x-portals: []
