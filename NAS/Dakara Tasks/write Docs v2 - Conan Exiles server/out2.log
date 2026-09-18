@@ -1,0 +1,129 @@
+2026-08-15T10:09:07.386789762Z [2026.08.15-10.09.07:371][639]LogNet: NotifyAcceptingConnection accepted from: 192.168.0.92:63654
+2026-08-15T10:09:07.386844972Z [2026.08.15-10.09.07:371][639]LogNetVersion: Checksum from delegate: 370197
+2026-08-15T10:09:07.504427839Z LogDreamworld: Display: PreLogin: [776df665ebd792b04f567ba979d3ef4c]
+2026-08-15T10:09:07.596199556Z [2026.08.15-10.09.07:404][640]LogNet: NotifyAcceptingConnection accepted from: 192.168.0.92:63654
+2026-08-15T10:09:07.596234096Z [2026.08.15-10.09.07:404][640]LogNet: Server accepting post-challenge connection from: 192.168.0.92:63654
+2026-08-15T10:09:07.596246906Z [2026.08.15-10.09.07:404][640]LogNet: IpConnection_2147235716 setting maximum channels to: 32767
+2026-08-15T10:09:07.596257706Z [2026.08.15-10.09.07:405][640]PacketHandlerLog: Loaded PacketHandler component: AESGCMHandlerComponent ()
+2026-08-15T10:09:07.596268416Z [2026.08.15-10.09.07:405][640]PacketHandlerLog: Loaded PacketHandler component: Engine.EngineHandlerComponentFactory (StatelessConnectHandlerComponent)
+2026-08-15T10:09:07.596278786Z [2026.08.15-10.09.07:405][640]LogNet: NotifyAcceptedConnection: Name: ConanSandbox, TimeStamp: 08/15/26 12:09:07, [UNetConnection] RemoteAddr: 192.168.0.92:63654, Name: IpConnection_2147235716, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_2147481090, IsServer: YES, PC: NULL, Owner: NULL, UniqueId: INVALID
+2026-08-15T10:09:07.596289926Z [2026.08.15-10.09.07:405][640]LogNet: AddClientConnection: Added client connection: [UNetConnection] RemoteAddr: 192.168.0.92:63654, Name: IpConnection_2147235716, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_2147481090, IsServer: YES, PC: NULL, Owner: NULL, UniqueId: INVALID
+2026-08-15T10:09:07.596300426Z [2026.08.15-10.09.07:437][641]LogNet: NotifyAcceptingChannel Control 0 server World /Game/Maps/ConanSandbox/ConanSandbox.ConanSandbox: Accepted
+2026-08-15T10:09:07.596311415Z [2026.08.15-10.09.07:437][641]LogNet: Remote platform little endian=1
+2026-08-15T10:09:07.596321575Z [2026.08.15-10.09.07:437][641]LogNet: This platform little endian=1
+2026-08-15T10:09:07.596332095Z [2026.08.15-10.09.07:504][643]LogNet: Login request: userId: STEAM:76561198077709373 platform: Fls
+2026-08-15T10:09:07.596342445Z [2026.08.15-10.09.07:504][643]LogDreamworld: Display: PreLogin: [776df665ebd792b04f567ba979d3ef4c]
+2026-08-15T10:09:07.596352595Z [2026.08.15-10.09.07:536][644]LogNet: Client netspeed is 100000
+2026-08-15T10:09:07.734616593Z LogFuncomLiveServices: Display: VerifyIdentity Completed: PlayFabId - [cef28885ce90f479918d7f41d3f32464] PlatformId - [776df665ebd792b04f567ba979d3ef4c].
+2026-08-15T10:09:07.805662019Z [2026.08.15-10.09.07:734][650]LogFuncomLiveServices: Display: VerifyIdentity Completed: PlayFabId - [cef28885ce90f479918d7f41d3f32464] PlatformId - [776df665ebd792b04f567ba979d3ef4c].
+2026-08-15T10:09:11.629631069Z LogScript: Warning: Script Msg: CacheAchievements or CacheAchievementDescriptions - Cannot map local player to unique net ID
+2026-08-15T10:09:11.629859568Z Login: Display: [BaseGameMode_C_2147481092] FindPlayerStart returns Translation: X=-50555.809 Y=321209.969 Z=-21130.000 Rotation: P=0.000000 Y=-85.786774 R=0.000000 Scale: X=0.800 Y=0.700 Z=1.000
+2026-08-15T10:09:11.634598180Z Login: Display: [FunCombat_PlayerController_C_2147235428 None] User [cef28885ce90f479918d7f41d3f32464] logged in.
+2026-08-15T10:09:11.634669170Z Login: Display: [BaseGameMode_C_2147481092] BaseGameMode.StartLogin PlayerID: {}
+2026-08-15T10:09:11.636127455Z [2026.08.15-10.09.11:628][768]LogNet: Join requested
+2026-08-15T10:09:11.636154854Z [2026.08.15-10.09.11:629][768]LogScript: Warning: Script Msg: CacheAchievements or CacheAchievementDescriptions - Cannot map local player to unique net ID
+2026-08-15T10:09:11.636171844Z [2026.08.15-10.09.11:629][768]Login: Display: [BaseGameMode_C_2147481092] FindPlayerStart returns Translation: X=-50555.809 Y=321209.969 Z=-21130.000 Rotation: P=0.000000 Y=-85.786774 R=0.000000 Scale: X=0.800 Y=0.700 Z=1.000
+2026-08-15T10:09:11.636187204Z [2026.08.15-10.09.11:634][768]Login: Display: [FunCombat_PlayerController_C_2147235428 None] User [cef28885ce90f479918d7f41d3f32464] logged in.
+2026-08-15T10:09:11.636201884Z [2026.08.15-10.09.11:634][768]Login: Display: [BaseGameMode_C_2147481092] BaseGameMode.StartLogin PlayerID: {}
+2026-08-15T10:09:11.636216014Z [2026.08.15-10.09.11:634][768]LogNet: Join succeeded: Kdandikk#42517
+2026-08-15T10:09:11.706187265Z LogRep: Warning: Property BP_ServerSettings_C::ServerRetirementTime (SourceClass: ServerSettings) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.708776494Z Login: Display: [FunCombat_PlayerController_C_2147235428 None] UserCharacterList: Loading Character 0
+2026-08-15T10:09:11.708856874Z Login: Display: [FunCombat_PlayerController_C_2147235428 None] Creating ADHOC Player Start Translation: X=-50555.809 Y=321209.969 Z=-21130.000 Rotation: P=0.000000 Y=-85.786774 R=0.000000 Scale: X=1.000 Y=1.000 Z=1.000
+2026-08-15T10:09:11.708993444Z Login: Display: [FunCombat_PlayerController_C_2147235428 None] PreBeginPlay login completed.
+2026-08-15T10:09:11.741902687Z Login: Display: [FunCombat_PlayerController_C_2147235428 None] Could not find actor with UID: 108. Creating new actor for character.
+2026-08-15T10:09:11.747227847Z ConanSandbox: Display: Character ID 108 has name Kdandikk and guild ID 0.
+2026-08-15T10:09:11.749030400Z LogRep: Warning: Property BasePlayerChar_C::ShowDLCItemsInFeatMenu (SourceClass: ConanCharacter) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.749504528Z LogRep: Warning: Property StatHolder::bReplicates (SourceClass: ActorComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.749568398Z LogRep: Warning: Property StatHolder::bIsActive (SourceClass: ActorComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.749632627Z LogRep: Warning: Property StatHolder::UID (SourceClass: PersistenceComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.750078086Z LogRep: Warning: Property CraftingQueue::AutoScheduleRecipes (SourceClass: CraftingQueue) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.751871439Z ConanSandbox: Warning: AConanPlayerController::Possess - Calling BattlEye::PlayerPossessed(this)
+2026-08-15T10:09:11.753084524Z LogCategoryConanPlayerController: Display: AConanPlayerController::TeleportPlayerServer: teleporting BasePlayerChar_C_2147235387 to (-50481.2, 320558.6, -21307.7)
+2026-08-15T10:09:11.753429652Z ConanSandbox: Warning: AConanCharacter::EnableLoadingInvulnerability enabled for BasePlayerChar_C_2147235387
+2026-08-15T10:09:11.755064306Z [2026.08.15-10.09.11:677][769]LogBlueprintUserMessages: [BaseGameMode_C_2147481092] STARTING LOGIN: A-1RH61DTWP7
+2026-08-15T10:09:11.755082856Z [2026.08.15-10.09.11:706][770]LogRep: Warning: Property BP_ServerSettings_C::ServerRetirementTime (SourceClass: ServerSettings) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.755094376Z [2026.08.15-10.09.11:708][770]LogBlueprintUserMessages: [BaseGameMode_C_2147481092] FOUND 1 CHARACTERS
+2026-08-15T10:09:11.755105526Z [2026.08.15-10.09.11:708][770]Login: Display: [FunCombat_PlayerController_C_2147235428 None] UserCharacterList: Loading Character 0
+2026-08-15T10:09:11.755115816Z [2026.08.15-10.09.11:708][770]Login: Display: [FunCombat_PlayerController_C_2147235428 None] Creating ADHOC Player Start Translation: X=-50555.809 Y=321209.969 Z=-21130.000 Rotation: P=0.000000 Y=-85.786774 R=0.000000 Scale: X=1.000 Y=1.000 Z=1.000
+2026-08-15T10:09:11.755127306Z [2026.08.15-10.09.11:708][770]Login: Display: [FunCombat_PlayerController_C_2147235428 None] PreBeginPlay login completed.
+2026-08-15T10:09:11.755141066Z [2026.08.15-10.09.11:741][771]Login: Display: [FunCombat_PlayerController_C_2147235428 None] Could not find actor with UID: 108. Creating new actor for character.
+2026-08-15T10:09:11.755155065Z [2026.08.15-10.09.11:747][771]ConanSandbox: Display: Character ID 108 has name Kdandikk and guild ID 0.
+2026-08-15T10:09:11.755165985Z [2026.08.15-10.09.11:747][771]ConanSandbox: UCharacterMapMarkerComponent::OnDataLoaded (after migrations): Key = 'ConanSandbox' Count = 1
+2026-08-15T10:09:11.755180985Z [2026.08.15-10.09.11:747][771]ConanSandbox: UCharacterMapMarkerComponent::OnDataLoaded: Sending 1 discovered markers to client.
+2026-08-15T10:09:11.755194855Z [2026.08.15-10.09.11:747][771]ConanSandbox: UCharacterMapMarkerComponent::InitialMarkerUpdate_Discovered_Implementation: Chunk received - 1 incoming, 0 new, 1 duplicates. Stored under key = 'ConanSandbox', Target now has 1 IDs.
+2026-08-15T10:09:11.755209615Z [2026.08.15-10.09.11:747][771]ConanSandbox: UCharacterMapMarkerComponent::InitialMarkerUpdate_Discovered_Implementation: All chunks received. Stored 1 discovered marker IDs under key='ConanSandbox'.
+2026-08-15T10:09:11.755222305Z [2026.08.15-10.09.11:747][771]ConanSandbox: UCharacterMapMarkerComponent::SendInitialMarkerUpdateChunked: Added (1) discovered markers. 
+2026-08-15T10:09:11.755232725Z [2026.08.15-10.09.11:747][771]ConanSandbox: UCharacterMapMarkerComponent::InitialMarkerUpdate_PlayerMarkers_Implementation: Added (0) player markers.
+2026-08-15T10:09:11.755243155Z [2026.08.15-10.09.11:747][771]ConanSandbox: UCharacterMapMarkerComponent::InitialMarkerUpdate_DynamicMarkers_Implementation: Added (0) dynamic markers.
+2026-08-15T10:09:11.755253515Z [2026.08.15-10.09.11:747][771]ConanSandbox: UCharacterMapMarkerComponent::InitialMarkerUpdate_DeathMarkers_Implementation: Added (0) death markers.
+2026-08-15T10:09:11.755264225Z [2026.08.15-10.09.11:749][771]LogRep: Warning: Property BasePlayerChar_C::ShowDLCItemsInFeatMenu (SourceClass: ConanCharacter) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.755275045Z [2026.08.15-10.09.11:749][771]LogRep: Warning: Property StatHolder::bReplicates (SourceClass: ActorComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.755287375Z [2026.08.15-10.09.11:749][771]LogRep: Warning: Property StatHolder::bIsActive (SourceClass: ActorComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.755299165Z [2026.08.15-10.09.11:749][771]LogRep: Warning: Property StatHolder::UID (SourceClass: PersistenceComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.755312085Z [2026.08.15-10.09.11:750][771]LogRep: Warning: Property CraftingQueue::AutoScheduleRecipes (SourceClass: CraftingQueue) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.755323515Z [2026.08.15-10.09.11:751][771]ConanSandbox: Warning: AConanPlayerController::Possess - Calling BattlEye::PlayerPossessed(this)
+2026-08-15T10:09:11.802397744Z [2026.08.15-10.09.11:753][771]LogCategoryCoLogRep: Warning: Property BP_NPC_Wildlife_Vulture_picking_C::ShowDLCItemsInFeatMenu (SourceClass: ConanCharacter) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:11.845631467Z nanPlayerController: Display: AConanPlayerController::TeleportPlayerServer: teleporting BasePlayerChar_C_2147235387 to (-50481.2, 320558.6, -21307.7)
+2026-08-15T10:09:11.845663367Z [2026.08.15-10.09.11:753][771]ConanSandbox: Warning: AConanCharacter::EnableLoadingInvulnerability enabled for BasePlayerChar_C_2147235387
+2026-08-15T10:09:11.845676647Z [2026.08.15-10.09.11:802][773]LogRep: Warning: Property BP_NPC_Wildlife_Vulture_picking_C::ShowDLCItemsInFeatMenu (SourceClass: ConanCharacter) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T10:09:12.137470933Z 0160:err:virtual:map_view anon mmap error Cannot allocate memory, size 0x12f000, unix_prot 0x3
+2026-08-15T10:09:12.137517443Z 0160:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 0011f000
+2026-08-15T10:09:17.680272693Z [2026.08.15-10.09.17:592][949]ConanSandbox: UCharacterMapMarkerComponent::ServerRequestInitialMarkerUpdate_Implementation:CharacterPersistenceComponent has done loading. Calling InitialMarkerUpdate.
+2026-08-15T10:09:17.680324562Z [2026.08.15-10.09.17:592][949]ConanSandbox: UCharacterMapMarkerComponent::SendInitialMarkerUpdateChunked: Added (1) discovered markers. 
+2026-08-15T10:09:29.535923925Z [2026.08.15-10.09.29:353][306]LogServerStats: Status report. Uptime=60 Mem=2326528000:33583095808:10132537344:10134495232 CPU=1.267848:15.214172 Players=1 FPS=23.27:61.69:8439.82 NPC_AILOD=1:1:0:12493 B_AILOD=0:0:0:32 P_AILOD=0:0:0:334
+2026-08-15T10:09:38.994977679Z ConanSandbox: Warning: AConanCharacter::DisableLoadingInvulnerability disabled for BasePlayerChar_C_2147235387
+2026-08-15T10:09:38.998743885Z [2026.08.15-10.09.38:994][599]ConanSandbox: Warning: AConanCharacter::DisableLoadingInvulnerability disabled for BasePlayerChar_C_2147235387
+2026-08-15T10:09:58.058123930Z LogNet: Warning: UNetDriver::ProcessRemoteFunction: Remote function NewPlayerJoinedSession called from actor FunCombat_PlayerController_C_2147235428 while actor is being destroyed. Function will not be processed.
+2026-08-15T10:09:58.058203189Z LogNet: Warning: UNetDriver::ProcessRemoteFunction: Remote function MulticastStopEmote called from actor BasePlayerChar_C_2147235387 while actor is being destroyed. Function will not be processed.
+2026-08-15T10:09:58.058479258Z LogNet: Warning: UNetDriver::ProcessRemoteFunction: Remote function MulticastSetCharacterState called from actor BasePlayerChar_C_2147235387 while actor is being destroyed. Function will not be processed.
+2026-08-15T10:09:58.058644948Z LogNet: Warning: UNetDriver::ProcessRemoteFunction: Remote function NewPlayerJoinedSession called from actor FunCombat_PlayerController_C_2147235428 while actor is being destroyed. Function will not be processed.
+2026-08-15T10:09:58.137734033Z [2026.08.15-10.09.58:023][178]LogNet: UChannel::ReceivedSequencedBunch: Bunch.bClose == true. ChIndex == 0. Calling ConditionalCleanUp.
+2026-08-15T10:09:58.137783973Z [2026.08.15-10.09.58:023][178]LogNet: UChannel::CleanUp: ChIndex == 0. Closing connection. [UChannel] ChIndex: 0, Closing: 0 [UNetConnection] RemoteAddr: 192.168.0.92:63654, Name: IpConnection_2147235716, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_2147481090, IsServer: YES, PC: FunCombat_PlayerController_C_2147235428, Owner: FunCombat_PlayerController_C_2147235428, UniqueId: STEAM:76561198077709373
+2026-08-15T10:09:58.137805862Z [2026.08.15-10.09.58:023][178]LogNet: UNetConnection::Close: [UNetConnection] RemoteAddr: 192.168.0.92:63654, Name: IpConnection_2147235716, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_2147481090, IsServer: YES, PC: FunCombat_PlayerController_C_2147235428, Owner: FunCombat_PlayerController_C_2147235428, UniqueId: STEAM:76561198077709373, Channels: 62, Time: 2026.08.15-10.09.58
+2026-08-15T10:09:58.137824942Z [2026.08.15-10.09.58:023][178]LogNet: Player disconnected: Kdandikk#42517
+2026-08-15T10:09:58.137842202Z [2026.08.15-10.09.58:023][178]LogNet: UNetConnection::SendCloseReason:
+2026-08-15T10:09:58.137858132Z [2026.08.15-10.09.58:023][178]LogNet:  - Result=ControlChannelClose, ErrorContext="ControlChannelClose"
+2026-08-15T10:09:58.137874672Z [2026.08.15-10.09.58:023][178]LogNet: UChannel::Close: Sending CloseBunch. ChIndex == 0. Name: [UChannel] ChIndex: 0, Closing: 0 [UNetConnection] RemoteAddr: 192.168.0.92:63654, Name: IpConnection_2147235716, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_2147481090, IsServer: YES, PC: FunCombat_PlayerController_C_2147235428, Owner: FunCombat_PlayerController_C_2147235428, UniqueId: STEAM:76561198077709373
+2026-08-15T10:09:58.137889632Z [2026.08.15-10.09.58:055][179]LogNet: UNetDriver::RemoveClientConnection - Removed address 192.168.0.92:63654 from MappedClientConnections for: [UNetConnection] RemoteAddr: 192.168.0.92:63654, Name: IpConnection_2147235716, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_2147481090, IsServer: YES, PC: FunCombat_PlayerController_C_2147235428, Owner: FunCombat_PlayerController_C_2147235428, UniqueId: STEAM:76561198077709373
+2026-08-15T10:09:58.137900462Z [2026.08.15-10.09.58:058][179]LogNet: Warning: UNetDriver::ProcessRemoteFunction: Remote function NewPlayerJoinedSession called from actor FunCombat_PlayerController_C_2147235428 while actor is being destroyed. Function will not be processed.
+2026-08-15T10:09:58.137910912Z [2026.08.15-10.09.58:058][179]LogNet: Warning: UNetDriver::ProcessRemoteFunction: Remote function MulticastStopEmote called from actor BasePlayerChar_C_2147235387 while actor is being destroyed. Function will not be processed.
+2026-08-15T10:09:58.137921272Z [2026.08.15-10.09.58:058][179]LogNet: Warning: UNetDriver::ProcessRemoteFunction: Remote function MulticastSetCharacterState called from actor BasePlayerChar_C_2147235387 while actor is being destroyed. Function will not be processed.
+2026-08-15T10:09:58.137931512Z [2026.08.15-10.09.58:058][179]LogNet: Warning: UNetDriver::ProcessRemoteFunction: Remote function NewPlayerJoinedSession called from actor FunCombat_PlayerController_C_2147235428 while actor is being destroyed. Function will not be processed.
+2026-08-15T10:10:00.752839410Z 0130:err:virtual:map_view anon mmap error Cannot allocate memory, size 0xdfe000, unix_prot 0x3
+2026-08-15T10:10:00.752896229Z 0130:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 00dee000
+2026-08-15T10:10:00.753653466Z 0130:err:virtual:map_view anon mmap error Cannot allocate memory, size 0xdfe000, unix_prot 0x3
+2026-08-15T10:10:00.753672996Z 0130:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 00dee000
+2026-08-15T10:10:00.753903695Z LogMemory: Warning: Freeing 33554432 bytes (32.0 MiB) from backup pool to handle out of memory.
+2026-08-15T10:10:00.753921165Z LogMemory: Warning: MemoryStats:
+2026-08-15T10:10:00.753930355Z  AvailablePhysical 2397085696 (2.23 GiB)
+2026-08-15T10:10:00.753938805Z   AvailableVirtual 2397085696 (2.23 GiB)
+2026-08-15T10:10:00.753949515Z       UsedPhysical 10192568320 (9.49 GiB)
+2026-08-15T10:10:00.753961045Z   PeakUsedPhysical 10251276288 (9.55 GiB)
+2026-08-15T10:10:00.753970695Z        UsedVirtual 10175873024 (9.48 GiB)
+2026-08-15T10:10:00.753978995Z    PeakUsedVirtual 10175873024 (9.48 GiB)
+2026-08-15T10:10:00.753988305Z LogWindows: Error: appError called: Fatal error: [File:C:\b\exiles\Engine\Source\Runtime\Core\Private\GenericPlatform\GenericPlatformMemory.cpp] [Line: 263] 
+2026-08-15T10:10:00.753997785Z Ran out of memory allocating 14606336 (13.9 MiB) bytes with alignment 0. Last error msg: Not enough memory..
+2026-08-15T10:10:00.754006485Z 
+2026-08-15T10:10:00.754014745Z 
+2026-08-15T10:10:00.754022975Z 
+2026-08-15T10:10:00.764192916Z [2026.08.15-10.10.00:754][261]LogMemory: Warning: Freeing 33554432 bytes (32.0 MiB) from backup pool to handle out of memory.
+2026-08-15T10:10:00.764214316Z [2026.08.15-10.10.00:754][261]LogMemory: Warning: MemoryStats:
+2026-08-15T10:10:00.764226226Z  AvailablePhysical 2397085696 (2.23 GiB)
+2026-08-15T10:10:00.764237076Z   AvailableVirtual 2397085696 (2.23 GiB)
+2026-08-15T10:10:00.764247236Z       UsedPhysical 10192568320 (9.49 GiB)
+2026-08-15T10:10:00.764257476Z   PeakUsedPhysical 10251276288 (9.55 GiB)
+2026-08-15T10:10:00.764267816Z        UsedVirtual 10175873024 (9.48 GiB)
+2026-08-15T10:10:00.764278326Z    PeakUsedVirtual 10175873024 (9.48 GiB)
+2026-08-15T10:10:00.764288976Z [2026.08.15-10.10.00:754][261]Allocator Stats for binned2 are not in this build set UE_MB2_ALLOCATOR_STATS 1 in MallocBinned2.cpp
+2026-08-15T10:10:00.764299306Z [2026.08.15-10.10.00:754][261]LogWindows: Error: appError called: Fatal error: [File:C:\b\exiles\Engine\Source\Runtime\Core\Private\GenericPlatform\GenericPlatformMemory.cpp] [Line: 263] 
+2026-08-15T10:10:00.764310185Z Ran out of memory allocating 14606336 (13.9 MiB) bytes with alignment 0. Last error msg: Not enough memory..
+2026-08-15T10:10:00.764320395Z 
+2026-08-15T10:10:00.764330545Z 
+2026-08-15T10:10:00.764340505Z 
+2026-08-15T10:10:00.764350655Z [2026.08.15-10.10.00:754][261]LogWindows: Windows GetLastError: Success. (0)
+2026-08-15T10:10:00.832700142Z 011c:err:virtual:map_pe_header mmap error Cannot allocate memory, range 0x6ffff8ed0000-0x6ffff8ed1000
+2026-08-15T10:10:00.873054066Z [2026.08.15-10.10.00:866][263]Log file closed, 08/15/26 12:10:00
+2026-08-15T10:10:05.859307510Z 0118:err:sync:RtlpWaitForCriticalSection section 00006FFFFEAE9B38 "dlls/msvcrt/lock.c: LOCKTABLEENTRY.crit" wait timed out in thread 0118, blocked by 011c, retrying (60 sec)
+2026-08-15T10:11:05.859377503Z 0118:err:sync:RtlpWaitForCriticalSection section 00006FFFFEAE9B38 "dlls/msvcrt/lock.c: LOCKTABLEENTRY.crit" wait timed out in thread 0118, blocked by 011c, retrying (60 sec)
+2026-08-15T10:12:00.775008531Z 0130:err:winediag:nodrv_CreateWindow Application tried to create a window, but no driver could be loaded.
+2026-08-15T10:12:00.775047461Z 0130:err:winediag:nodrv_CreateWindow L"Make sure that your display server is running and that its variables are set."

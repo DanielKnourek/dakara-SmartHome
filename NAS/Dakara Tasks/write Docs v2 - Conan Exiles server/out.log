@@ -1,0 +1,1646 @@
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+ILocalize::AddFile() failed to load file "public/steambootstrapper_english.txt".
+[  0%] Checking for available update...
+[----] Downloading update (0 of 40321 KB)...
+[  0%] Downloading update (0 of 40321 KB)...
+[  0%] Downloading update (0 of 40321 KB)...
+[  0%] Downloading update (0 of 40321 KB)...
+[  0%] Downloading update (4520 of 40321 KB)...
+[ 11%] Downloading update (9564 of 40321 KB)...
+[ 23%] Downloading update (14514 of 40321 KB)...
+[ 35%] Downloading update (18375 of 40321 KB)...
+[ 45%] Downloading update (21821 of 40321 KB)...
+[ 54%] Downloading update (24936 of 40321 KB)...
+[ 61%] Downloading update (27627 of 40321 KB)...
+[ 68%] Downloading update (29388 of 40321 KB)...
+[ 72%] Downloading update (31155 of 40321 KB)...
+[ 77%] Downloading update (32711 of 40321 KB)...
+[ 81%] Downloading update (34329 of 40321 KB)...
+[ 85%] Downloading update (36068 of 40321 KB)...
+[ 89%] Downloading update (37717 of 40321 KB)...
+[ 93%] Downloading update (39319 of 40321 KB)...
+[ 97%] Downloading update (40321 of 40321 KB)...
+[100%] Download Complete.
+[----] Applying update...
+[----] Extracting package...
+[----] Extracting package...
+[----] Extracting package...
+[----] Extracting package...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Cleaning up...
+[----] Update complete, launching...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+[  0%] Downloading update...
+[  0%] Checking for available updates...
+[----] Download complete.
+[----] Extracting package...
+[----] Extracting package...
+[----] Extracting package...
+[----] Extracting package...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Installing update...
+[----] Cleaning up...
+[----] Update complete, launching Steamcmd...
+UpdateUI: skip show logo
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mWine not initialized, starting wineboot.
+Game not installed.
+Start game download...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x3) reconfiguring, progress: 0.00 (0 / 0)
+[0mPosixFileOpen: RESOLVE_BENEATH unsupported, falling back to plain open()
+PosixFileOpen: RESOLVE_BENEATH unsupported, falling back to plain open()
+ Update state (0x61) downloading, progress: 1.31 (64647928 / 4943398691)
+[0m Update state (0x61) downloading, progress: 2.74 (135641228 / 4943398691)
+[0m Update state (0x61) downloading, progress: 2.74 (135641228 / 4943398691)
+[0m Update state (0x61) downloading, progress: 3.96 (195629812 / 4943398691)
+[0m Update state (0x61) downloading, progress: 5.35 (264394802 / 4943398691)
+[0m Update state (0x61) downloading, progress: 6.89 (340794045 / 4943398691)
+[0m Update state (0x61) downloading, progress: 7.32 (361765565 / 4943398691)
+[0m Update state (0x61) downloading, progress: 7.32 (361765565 / 4943398691)
+[0m Update state (0x61) downloading, progress: 8.72 (430971952 / 4943398691)
+[0m Update state (0x61) downloading, progress: 8.72 (430971952 / 4943398691)
+[0m Update state (0x61) downloading, progress: 9.88 (488380157 / 4943398691)
+[0m Update state (0x61) downloading, progress: 9.88 (488380157 / 4943398691)
+[0m Update state (0x61) downloading, progress: 11.29 (558089709 / 4943398691)
+[0m Update state (0x61) downloading, progress: 11.29 (558089709 / 4943398691)
+[0m Update state (0x61) downloading, progress: 12.35 (610336274 / 4943398691)
+[0m Update state (0x61) downloading, progress: 12.35 (610336274 / 4943398691)
+[0m Update state (0x61) downloading, progress: 12.35 (610336274 / 4943398691)
+[0m Update state (0x61) downloading, progress: 13.73 (678496809 / 4943398691)
+[0m Update state (0x61) downloading, progress: 13.73 (678496809 / 4943398691)
+[0m Update state (0x61) downloading, progress: 15.16 (749373321 / 4943398691)
+[0m Update state (0x61) downloading, progress: 15.16 (749373321 / 4943398691)
+[0m Update state (0x61) downloading, progress: 16.28 (804947849 / 4943398691)
+[0m Update state (0x61) downloading, progress: 16.28 (804947849 / 4943398691)
+[0m Update state (0x61) downloading, progress: 16.28 (804947849 / 4943398691)
+[0m Update state (0x61) downloading, progress: 17.85 (882542729 / 4943398691)
+[0m Update state (0x61) downloading, progress: 17.85 (882542729 / 4943398691)
+[0m Update state (0x61) downloading, progress: 19.36 (956991385 / 4943398691)
+[0m Update state (0x61) downloading, progress: 19.68 (972720025 / 4943398691)
+[0m Update state (0x61) downloading, progress: 19.68 (972720025 / 4943398691)
+[0m Update state (0x61) downloading, progress: 21.16 (1046119817 / 4943398691)
+[0m Update state (0x61) downloading, progress: 21.16 (1046119817 / 4943398691)
+[0m Update state (0x61) downloading, progress: 21.93 (1083868553 / 4943398691)
+[0m Update state (0x61) downloading, progress: 22.52 (1113228681 / 4943398691)
+[0m Update state (0x61) downloading, progress: 22.52 (1113228681 / 4943398691)
+[0m Update state (0x61) downloading, progress: 23.92 (1182434697 / 4943398691)
+[0m Update state (0x61) downloading, progress: 23.92 (1182434697 / 4943398691)
+[0m Update state (0x61) downloading, progress: 25.19 (1245349257 / 4943398691)
+[0m Update state (0x61) downloading, progress: 25.19 (1245349257 / 4943398691)
+[0m Update state (0x61) downloading, progress: 26.55 (1312458121 / 4943398691)
+[0m Update state (0x61) downloading, progress: 26.55 (1312458121 / 4943398691)
+[0m Update state (0x61) downloading, progress: 27.86 (1377469833 / 4943398691)
+[0m Update state (0x61) downloading, progress: 27.86 (1377469833 / 4943398691)
+[0m Update state (0x61) downloading, progress: 29.37 (1451918729 / 4943398691)
+[0m Update state (0x61) downloading, progress: 29.43 (1455064457 / 4943398691)
+[0m Update state (0x61) downloading, progress: 29.43 (1455064457 / 4943398691)
+[0m Update state (0x61) downloading, progress: 30.88 (1526367625 / 4943398691)
+[0m Update state (0x61) downloading, progress: 30.88 (1526367625 / 4943398691)
+[0m Update state (0x61) downloading, progress: 32.47 (1605010825 / 4943398691)
+[0m Update state (0x61) downloading, progress: 32.47 (1605010825 / 4943398691)
+[0m Update state (0x61) downloading, progress: 33.95 (1678411145 / 4943398691)
+[0m Update state (0x61) downloading, progress: 33.95 (1678411145 / 4943398691)
+[0m Update state (0x61) downloading, progress: 35.27 (1743423657 / 4943398691)
+[0m Update state (0x61) downloading, progress: 35.31 (1745521609 / 4943398691)
+[0m Update state (0x61) downloading, progress: 35.31 (1745521609 / 4943398691)
+[0m Update state (0x61) downloading, progress: 36.73 (1815776201 / 4943398691)
+[0m Update state (0x61) downloading, progress: 36.73 (1815776201 / 4943398691)
+[0m Update state (0x61) downloading, progress: 38.30 (1893370825 / 4943398691)
+[0m Update state (0x61) downloading, progress: 38.30 (1893370825 / 4943398691)
+[0m Update state (0x61) downloading, progress: 39.22 (1938922345 / 4943398691)
+[0m Update state (0x61) downloading, progress: 39.77 (1966185321 / 4943398691)
+[0m Update state (0x61) downloading, progress: 39.77 (1966185321 / 4943398691)
+[0m Update state (0x61) downloading, progress: 41.53 (2053083099 / 4943398691)
+[0m Update state (0x61) downloading, progress: 41.53 (2053083099 / 4943398691)
+[0m Update state (0x61) downloading, progress: 43.10 (2130676923 / 4943398691)
+[0m Update state (0x61) downloading, progress: 43.10 (2130676923 / 4943398691)
+[0m Update state (0x61) downloading, progress: 44.74 (2211857031 / 4943398691)
+[0m Update state (0x61) downloading, progress: 44.74 (2211857031 / 4943398691)
+[0m Update state (0x61) downloading, progress: 44.74 (2211857031 / 4943398691)
+[0m Update state (0x61) downloading, progress: 46.53 (2300074512 / 4943398691)
+[0m Update state (0x61) downloading, progress: 46.53 (2300074512 / 4943398691)
+[0m Update state (0x61) downloading, progress: 48.54 (2399302533 / 4943398691)
+[0m Update state (0x61) downloading, progress: 48.54 (2399302533 / 4943398691)
+[0m Update state (0x61) downloading, progress: 51.05 (2523361573 / 4943398691)
+[0m Update state (0x61) downloading, progress: 51.05 (2523361573 / 4943398691)
+[0m Update state (0x61) downloading, progress: 51.05 (2523361573 / 4943398691)
+[0m Update state (0x61) downloading, progress: 53.55 (2647092901 / 4943398691)
+[0m Update state (0x61) downloading, progress: 53.55 (2647092901 / 4943398691)
+[0m Update state (0x61) downloading, progress: 56.14 (2775021541 / 4943398691)
+[0m Update state (0x61) downloading, progress: 56.14 (2775021541 / 4943398691)
+[0m Update state (0x61) downloading, progress: 56.14 (2775021541 / 4943398691)
+[0m Update state (0x61) downloading, progress: 59.11 (2921821285 / 4943398691)
+[0m Update state (0x61) downloading, progress: 59.11 (2921821285 / 4943398691)
+[0m Update state (0x61) downloading, progress: 61.27 (3028777157 / 4943398691)
+[0m Update state (0x61) downloading, progress: 61.27 (3028777157 / 4943398691)
+[0m Update state (0x61) downloading, progress: 64.20 (3173484728 / 4943398691)
+[0m Update state (0x61) downloading, progress: 64.24 (3175581880 / 4943398691)
+[0m Update state (0x61) downloading, progress: 64.24 (3175581880 / 4943398691)
+[0m Update state (0x61) downloading, progress: 66.51 (3287866328 / 4943398691)
+[0m Update state (0x61) downloading, progress: 66.51 (3287866328 / 4943398691)
+[0m Update state (0x61) downloading, progress: 69.01 (3411473547 / 4943398691)
+[0m Update state (0x61) downloading, progress: 69.01 (3411473547 / 4943398691)
+[0m Update state (0x61) downloading, progress: 71.14 (3516887517 / 4943398691)
+[0m Update state (0x61) downloading, progress: 71.29 (3523935741 / 4943398691)
+[0m Update state (0x61) downloading, progress: 71.29 (3523935741 / 4943398691)
+[0m Update state (0x61) downloading, progress: 73.38 (3627434957 / 4943398691)
+[0m Update state (0x61) downloading, progress: 73.38 (3627434957 / 4943398691)
+[0m Update state (0x61) downloading, progress: 75.11 (3712766107 / 4943398691)
+[0m Update state (0x61) downloading, progress: 75.11 (3712766107 / 4943398691)
+[0m Update state (0x61) downloading, progress: 76.82 (3797478353 / 4943398691)
+[0m Update state (0x61) downloading, progress: 76.82 (3797478353 / 4943398691)
+[0m Update state (0x61) downloading, progress: 78.50 (3880675072 / 4943398691)
+[0m Update state (0x61) downloading, progress: 78.50 (3880675072 / 4943398691)
+[0m Update state (0x61) downloading, progress: 80.26 (3967706208 / 4943398691)
+[0m Update state (0x61) downloading, progress: 80.43 (3976094816 / 4943398691)
+[0m Update state (0x61) downloading, progress: 80.43 (3976094816 / 4943398691)
+[0m Update state (0x61) downloading, progress: 82.11 (4058932320 / 4943398691)
+[0m Update state (0x61) downloading, progress: 82.11 (4058932320 / 4943398691)
+[0m Update state (0x61) downloading, progress: 83.91 (4148059072 / 4943398691)
+[0m Update state (0x61) downloading, progress: 84.07 (4155858992 / 4943398691)
+[0m Update state (0x61) downloading, progress: 84.07 (4155858992 / 4943398691)
+[0m Update state (0x61) downloading, progress: 86.07 (4254577708 / 4943398691)
+[0m Update state (0x61) downloading, progress: 86.07 (4254577708 / 4943398691)
+[0m Update state (0x61) downloading, progress: 88.05 (4352595707 / 4943398691)
+[0m Update state (0x61) downloading, progress: 88.28 (4364130043 / 4943398691)
+[0m Update state (0x61) downloading, progress: 88.28 (4364130043 / 4943398691)
+[0m Update state (0x61) downloading, progress: 90.54 (4475974354 / 4943398691)
+[0m Update state (0x61) downloading, progress: 90.54 (4475974354 / 4943398691)
+[0m Update state (0x61) downloading, progress: 92.25 (4560098686 / 4943398691)
+[0m Update state (0x61) downloading, progress: 92.65 (4580173439 / 4943398691)
+[0m Update state (0x61) downloading, progress: 92.65 (4580173439 / 4943398691)
+[0m Update state (0x61) downloading, progress: 94.08 (4650782197 / 4943398691)
+[0m Update state (0x61) downloading, progress: 94.08 (4650782197 / 4943398691)
+[0m Update state (0x61) downloading, progress: 97.11 (4800551869 / 4943398691)
+[0m Update state (0x61) downloading, progress: 99.77 (4931864355 / 4943398691)
+[0m Update state (0x81) verifying update, progress: 15.34 (758235649 / 4943398691)
+[0m Update state (0x101) committing, progress: 100.00 (4943398691 / 4943398691)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame download done.
+Link config dir /conanexiles/ConanSandbox/DakaraConan
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x3) reconfiguring, progress: 0.00 (0 / 0)
+[0m Update state (0x5) verifying install, progress: 22.36 (1105502796 / 4943398691)
+[0m Update state (0x5) verifying install, progress: 52.31 (2585858185 / 4943398691)
+[0m Update state (0x5) verifying install, progress: 81.79 (4043050235 / 4943398691)
+[0mPosixFileOpen: RESOLVE_BENEATH unsupported, falling back to plain open()
+ Update state (0x61) downloading, progress: 0.61 (1048576 / 172065224)
+[0m Update state (0x61) downloading, progress: 25.26 (43459158 / 172065224)
+[0m Update state (0x61) downloading, progress: 40.31 (69359132 / 172065224)
+[0m Update state (0x61) downloading, progress: 48.15 (82855345 / 172065224)
+[0m Update state (0x61) downloading, progress: 48.15 (82855345 / 172065224)
+[0m Update state (0x61) downloading, progress: 73.14 (125841258 / 172065224)
+[0m Update state (0x61) downloading, progress: 73.14 (125841258 / 172065224)
+[0m Update state (0x61) downloading, progress: 98.24 (169042946 / 172065224)
+[0m Update state (0x101) committing, progress: 100.00 (172065224 / 172065224)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.46 (1404548780 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.60 (2895286865 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.19 (4357721795 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.89 (1426595673 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 57.04 (2917670745 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.42 (4369619915 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.79 (1421352793 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 57.00 (2915573593 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.65 (4381154251 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.66 (1415061337 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.91 (2911379289 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.48 (4372765643 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.56 (1409818457 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.77 (2904039257 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.36 (4366474187 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.78 (1420989009 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.97 (2914161233 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.60 (4378693315 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.40 (1401403052 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.60 (2895286865 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.11 (4353527491 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.48 (1405597356 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.62 (2896335441 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.31 (4364013251 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.93 (1428692825 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 57.04 (2917670745 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.54 (4375911371 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.52 (1407721305 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.48 (2889359193 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.07 (4351794123 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.58 (1410867033 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.09 (2869436249 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 84.37 (4316142539 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.91 (1427644249 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 57.14 (2922913625 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.75 (4386397131 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.70 (1417158489 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.89 (2910330713 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.30 (4363328459 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.81 (1422401369 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.89 (2910330713 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.36 (4366474187 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.54 (1408769881 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.75 (2902990681 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.26 (4361231307 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.58 (1410867033 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.59 (2894602073 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.21 (4359134155 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 26.98 (1380241711 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.11 (2870121041 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 84.70 (4332555971 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.63 (1413648977 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.80 (2905772625 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.39 (4368207555 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.33 (1398067503 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.37 (2883752529 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 84.90 (4343041731 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.74 (1419255641 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.85 (2908233561 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.44 (4370668491 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.48 (1405597356 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.54 (2892141137 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.23 (4359818947 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.54 (1408769881 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.77 (2904039257 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.34 (4365425611 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.31 (1397235545 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.32 (2880970585 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 84.97 (4346551243 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.40 (1401429849 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.56 (2893553497 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.01 (4348648395 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.58 (1410867033 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.79 (2905087833 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.40 (4368571339 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.64 (1414012761 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.79 (2905087833 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.38 (4367522763 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.64 (1414012761 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.85 (2908233561 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.48 (4372765643 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.68 (1416109913 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.95 (2913476441 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.50 (4373814219 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.01 (1381506905 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.18 (2873630553 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 84.62 (4328725451 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.17 (1389895513 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.34 (2882019161 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 84.78 (4337114059 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.44 (1403527001 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.61 (2895650649 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.17 (4357037003 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.33 (1398284121 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 55.72 (2850561881 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 84.35 (4315093963 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.58 (1410867033 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.22 (2875727705 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 84.89 (4342356939 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.53 (1408406097 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.76 (2903675473 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 85.33 (4365061827 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0mUnloading Steam API...[0mOK
+[0mStart game update...
+WARNING: setlocale('en_US.UTF-8') failed, using locale: 'C'. International characters may not work.
+Redirecting stderr to '/home/conanexiles/Steam/logs/stderr.txt'
+Logging directory: '/home/conanexiles/Steam/logs'
+[  0%] Checking for available updates...
+[----] Verifying installation...
+UpdateUI: skip show logo
+Steam Console Client (c) Valve Corporation - version 1785799152
+-- type 'quit' to exit --
+Loading Steam API...[0mOK
+[0m
+Connecting anonymously to Steam Public...[0mOK
+[0mWaiting for client config...[0mOK
+[0mWaiting for user info...[0mOK
+[0m"@sSteamCmdForcePlatformType" = "windows"
+[0m Update state (0x5) verifying install, progress: 27.17 (1389678895 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 56.29 (2879558225 / 5115463915)
+[0m Update state (0x5) verifying install, progress: 84.90 (4343041731 / 5115463915)
+[0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+[0mSuccess! App '443030' fully installed.
+[0mUnloading Steam API...[0mOK
+[0mGame update done.
+Deleted existing mods.
+Starting virtual X frame buffer: Xvfb.

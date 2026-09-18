@@ -1,0 +1,255 @@
+2026-08-15T11:27:01.069108787Z LogTemp: Error: Character 'BP_NPC_Wildlife_Komodo_C_2147329025' is in an unsafe movement move (currently 4) while in AILOD3
+2026-08-15T11:27:01.069186677Z 0118:err:eventlog:ReportEventW L"Character 'BP_NPC_Wildlife_Komodo_C_2147329025' is in an unsafe movement move (currently 4) while in AILOD3"
+2026-08-15T11:27:01.204178245Z [2026.08.15-11.27.01:018][ 96]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.204229895Z [2026.08.15-11.27.01:030][ 96]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.204249295Z [2026.08.15-11.27.01:069][ 97]LogTemp: Error: Character 'BP_NPC_Wildlife_Komodo_C_2147329025' is in an unsafe movement move (currently 4) while in AILOD3
+2026-08-15T11:27:01.476669663Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.489999756Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.493994263Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.498251018Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.614523882Z [2026.08.15-11.27.01:476][ 97]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.614556841Z [2026.08.15-11.27.01:489][ 97]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.614569781Z [2026.08.15-11.27.01:493][ 97]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.614580531Z [2026.08.15-11.27.01:498][ 97]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.963985661Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.976322077Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.979983825Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.987446928Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:01.990786366Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.025025567Z [2026.08.15-11.27.01:963][ 98]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.025052227Z [2026.08.15-11.27.01:976][ 98]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.025064307Z [2026.08.15-11.27.01:979][ 98]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.025075107Z [2026.08.15-11.27.01:987][ 98]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.025087527Z [2026.08.15-11.27.01:990][ 98]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.443659674Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.446248855Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.468145079Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.636717930Z [2026.08.15-11.27.02:443][ 99]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.636757090Z [2026.08.15-11.27.02:446][ 99]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.636770240Z [2026.08.15-11.27.02:468][ 99]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.881361815Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:02.889550596Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.047221485Z [2026.08.15-11.27.02:881][100]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.047256475Z [2026.08.15-11.27.02:889][100]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.259747473Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.263908078Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.457699601Z [2026.08.15-11.27.03:259][101]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.457738901Z [2026.08.15-11.27.03:263][101]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.632193321Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeashShortSightHold' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.641239389Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.667029059Z [2026.08.15-11.27.03:632][102]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeashShortSightHold' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.667054499Z [2026.08.15-11.27.03:641][102]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.945260727Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.961770319Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:03.962723116Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.073991217Z [2026.08.15-11.27.03:945][103]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.074025177Z [2026.08.15-11.27.03:961][103]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.074041467Z [2026.08.15-11.27.03:962][103]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.285076690Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeashShortSightHold' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.286326885Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.484522092Z [2026.08.15-11.27.04:285][104]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeashShortSightHold' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.484560432Z [2026.08.15-11.27.04:286][104]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.593684011Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.693877941Z [2026.08.15-11.27.04:593][105]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.904853334Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:04.914357291Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:05.104588456Z [2026.08.15-11.27.04:904][106]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:05.104627326Z [2026.08.15-11.27.04:914][106]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:05.195766157Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:05.318245849Z [2026.08.15-11.27.05:195][107]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestMedLeash' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:05.437109244Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:05.527655068Z [2026.08.15-11.27.05:437][108]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:05.928783076Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:05.938706081Z [2026.08.15-11.27.05:928][110]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:05.953544459Z LogTemp: Error: Character 'BP_NPC_Wildlife_Undead_Pirate6_C_2147284462' is in an unsafe movement move (currently 4) while in AILOD3
+2026-08-15T11:27:05.953621759Z 0118:err:eventlog:ReportEventW L"Character 'BP_NPC_Wildlife_Undead_Pirate6_C_2147284462' is in an unsafe movement move (currently 4) while in AILOD3"
+2026-08-15T11:27:06.137881065Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.147994590Z [2026.08.15-11.27.05:953][111]LogTemp: Error: Character 'BP_NPC_Wildlife_Undead_Pirate6_C_2147284462' is in an unsafe movement move (currently 4) while in AILOD3
+2026-08-15T11:27:06.148018820Z [2026.08.15-11.27.06:137][111]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.155971502Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.357629947Z [2026.08.15-11.27.06:155][111]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.362666430Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.372978904Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.561205226Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.564052706Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.567048016Z [2026.08.15-11.27.06:362][112]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.567069985Z [2026.08.15-11.27.06:372][112]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.567081985Z [2026.08.15-11.27.06:561][113]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.567092755Z [2026.08.15-11.27.06:564][113]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.929474789Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:06.977960200Z [2026.08.15-11.27.06:929][115]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:07.361592819Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:07.365496735Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:07.372386221Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:07.388329406Z [2026.08.15-11.27.07:361][118]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:07.388354976Z [2026.08.15-11.27.07:365][118]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:07.388367116Z [2026.08.15-11.27.07:372][118]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:07.735406753Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:07.800165636Z [2026.08.15-11.27.07:735][121]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:07.843185796Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:08.013274802Z [2026.08.15-11.27.07:843][122]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:08.151869067Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:08.222570340Z [2026.08.15-11.27.08:151][125]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:08.428595510Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:08.431475170Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:08.432090858Z [2026.08.15-11.27.08:428][128]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:08.432107468Z [2026.08.15-11.27.08:431][128]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:08.782126165Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:08.842802213Z [2026.08.15-11.27.08:782][133]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:08.975033691Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.034079105Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.052202791Z [2026.08.15-11.27.08:974][136]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.052239761Z [2026.08.15-11.27.09:034][137]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.085468765Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.136948355Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.261695209Z [2026.08.15-11.27.09:085][138]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.261732039Z [2026.08.15-11.27.09:136][139]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.285201177Z SpawnTable: Error: Data: USpawnTableLibrary::SpawnNPCFromWeightedTable - could not find weighted table with id: Wildlife_Siptah_Firstman_Warrior4
+2026-08-15T11:27:09.285263307Z 0118:err:eventlog:ReportEventW L"Data: USpawnTableLibrary::SpawnNPCFromWeightedTable - could not find weighted table with id: Wildlife_Siptah_Firstman_Warrior4"
+2026-08-15T11:27:09.471536936Z [2026.08.15-11.27.09:285][142]SpawnTable: Error: Data: USpawnTableLibrary::SpawnNPCFromWeightedTable - could not find weighted table with id: Wildlife_Siptah_Firstman_Warrior4
+2026-08-15T11:27:09.488280418Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.526267725Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.673676730Z [2026.08.15-11.27.09:488][147]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.673714290Z [2026.08.15-11.27.09:525][148]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.684226063Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.821370134Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.883019178Z [2026.08.15-11.27.09:684][152]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.883054638Z [2026.08.15-11.27.09:821][156]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:09.983450847Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:10.082746530Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:10.092371916Z [2026.08.15-11.27.09:983][161]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:10.092403066Z [2026.08.15-11.27.10:082][164]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:10.114843808Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:10.216697432Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:10.301709535Z [2026.08.15-11.27.10:114][165]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:10.301752645Z [2026.08.15-11.27.10:216][168]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:11.880816187Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:11.919023773Z [2026.08.15-11.27.11:880][219]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:12.076863152Z LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:12.128285632Z [2026.08.15-11.27.12:076][225]LogDataTable: Warning: UDataTable::FindRow : 'AIDataTable' requested row 'WarTestShortLeashShortSightWithdraw' not in DataTable '/Game/Systems/AI/NewAI/AIDataTable.AIDataTable'.
+2026-08-15T11:27:28.201758005Z [2026.08.15-11.27.28:000][454]LogNet: UNetDriver::TickDispatch: Very long time between ticks. DeltaTime: 8.44, Realtime: 0.00. IpNetDriver_2147481090
+2026-08-15T11:27:30.001543876Z LogDreamworld: Display: PreLogin: [776df665ebd792b04f567ba979d3ef4c]
+2026-08-15T11:27:30.020401860Z [2026.08.15-11.27.29:870][511]LogNet: NotifyAcceptingConnection accepted from: 192.168.0.92:62032
+2026-08-15T11:27:30.020424940Z [2026.08.15-11.27.29:902][512]LogNet: NotifyAcceptingConnection accepted from: 192.168.0.92:62032
+2026-08-15T11:27:30.020436510Z [2026.08.15-11.27.29:903][512]LogNet: Server accepting post-challenge connection from: 192.168.0.92:62032
+2026-08-15T11:27:30.020447140Z [2026.08.15-11.27.29:903][512]LogNet: IpConnection_2147235995 setting maximum channels to: 32767
+2026-08-15T11:27:30.020457250Z [2026.08.15-11.27.29:903][512]PacketHandlerLog: Loaded PacketHandler component: AESGCMHandlerComponent ()
+2026-08-15T11:27:30.020467310Z [2026.08.15-11.27.29:903][512]PacketHandlerLog: Loaded PacketHandler component: Engine.EngineHandlerComponentFactory (StatelessConnectHandlerComponent)
+2026-08-15T11:27:30.020477920Z [2026.08.15-11.27.29:903][512]LogNet: NotifyAcceptedConnection: Name: ConanSandbox, TimeStamp: 08/15/26 13:27:29, [UNetConnection] RemoteAddr: 192.168.0.92:62032, Name: IpConnection_2147235995, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_2147481090, IsServer: YES, PC: NULL, Owner: NULL, UniqueId: INVALID
+2026-08-15T11:27:30.020512500Z [2026.08.15-11.27.29:903][512]LogNet: AddClientConnection: Added client connection: [UNetConnection] RemoteAddr: 192.168.0.92:62032, Name: IpConnection_2147235995, Driver: Name:GameNetDriver Def:GameNetDriver IpNetDriver_2147481090, IsServer: YES, PC: NULL, Owner: NULL, UniqueId: INVALID
+2026-08-15T11:27:30.020527429Z [2026.08.15-11.27.29:935][513]LogNet: NotifyAcceptingChannel Control 0 server World /Game/Maps/ConanSandbox/ConanSandbox.ConanSandbox: Accepted
+2026-08-15T11:27:30.020538119Z [2026.08.15-11.27.29:935][513]LogNet: Remote platform little endian=1
+2026-08-15T11:27:30.020548339Z [2026.08.15-11.27.29:935][513]LogNet: This platform little endian=1
+2026-08-15T11:27:30.020558599Z [2026.08.15-11.27.30:001][515]LogNet: Login request: userId: STEAM:76561198077709373 platform: Fls
+2026-08-15T11:27:30.020568989Z [2026.08.15-11.27.30:001][515]LogDreamworld: Display: PreLogin: [776df665ebd792b04f567ba979d3ef4c]
+2026-08-15T11:27:30.229737278Z [2026.08.15-11.27.30:034][516]LogNet: Client netspeed is 100000
+2026-08-15T11:27:30.232295900Z LogFuncomLiveServices: Display: VerifyIdentity Completed: PlayFabId - [cef28885ce90f479918d7f41d3f32464] PlatformId - [776df665ebd792b04f567ba979d3ef4c].
+2026-08-15T11:27:30.438976737Z [2026.08.15-11.27.30:232][522]LogFuncomLiveServices: Display: VerifyIdentity Completed: PlayFabId - [cef28885ce90f479918d7f41d3f32464] PlatformId - [776df665ebd792b04f567ba979d3ef4c].
+2026-08-15T11:27:30.987947419Z LogScript: Warning: Script Msg: CacheAchievements or CacheAchievementDescriptions - Cannot map local player to unique net ID
+2026-08-15T11:27:30.988223458Z Login: Display: [BaseGameMode_C_2147481092] FindPlayerStart returns Translation: X=-50555.809 Y=321209.969 Z=-21130.000 Rotation: P=0.000000 Y=-85.786774 R=0.000000 Scale: X=0.800 Y=0.700 Z=1.000
+2026-08-15T11:27:30.992972441Z Login: Display: [FunCombat_PlayerController_C_2147235906 None] User [cef28885ce90f479918d7f41d3f32464] logged in.
+2026-08-15T11:27:30.993048371Z Login: Display: [BaseGameMode_C_2147481092] BaseGameMode.StartLogin PlayerID: {}
+2026-08-15T11:27:31.050775459Z [2026.08.15-11.27.30:987][545]LogNet: Join requested
+2026-08-15T11:27:31.050809069Z [2026.08.15-11.27.30:987][545]LogScript: Warning: Script Msg: CacheAchievements or CacheAchievementDescriptions - Cannot map local player to unique net ID
+2026-08-15T11:27:31.050822089Z [2026.08.15-11.27.30:988][545]Login: Display: [BaseGameMode_C_2147481092] FindPlayerStart returns Translation: X=-50555.809 Y=321209.969 Z=-21130.000 Rotation: P=0.000000 Y=-85.786774 R=0.000000 Scale: X=0.800 Y=0.700 Z=1.000
+2026-08-15T11:27:31.050833219Z [2026.08.15-11.27.30:992][545]Login: Display: [FunCombat_PlayerController_C_2147235906 None] User [cef28885ce90f479918d7f41d3f32464] logged in.
+2026-08-15T11:27:31.050844589Z [2026.08.15-11.27.30:993][545]Login: Display: [BaseGameMode_C_2147481092] BaseGameMode.StartLogin PlayerID: {}
+2026-08-15T11:27:31.050855459Z [2026.08.15-11.27.30:993][545]LogNet: Join succeeded: Kdandikk#42517
+2026-08-15T11:27:31.062281089Z LogRep: Warning: Property BP_ServerSettings_C::ServerRetirementTime (SourceClass: ServerSettings) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.097165667Z Login: Display: [FunCombat_PlayerController_C_2147235906 None] UserCharacterList: Loading Character 0
+2026-08-15T11:27:31.097230767Z Login: Display: [FunCombat_PlayerController_C_2147235906 None] Creating ADHOC Player Start Translation: X=-50555.809 Y=321209.969 Z=-21130.000 Rotation: P=0.000000 Y=-85.786774 R=0.000000 Scale: X=1.000 Y=1.000 Z=1.000
+2026-08-15T11:27:31.097342557Z Login: Display: [FunCombat_PlayerController_C_2147235906 None] PreBeginPlay login completed.
+2026-08-15T11:27:31.128442578Z Login: Display: [FunCombat_PlayerController_C_2147235906 None] Could not find actor with UID: 108. Creating new actor for character.
+2026-08-15T11:27:31.133426730Z ConanSandbox: Display: Character ID 108 has name Kdandikk and guild ID 0.
+2026-08-15T11:27:31.135305554Z LogRep: Warning: Property BasePlayerChar_C::ShowDLCItemsInFeatMenu (SourceClass: ConanCharacter) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.135868482Z LogRep: Warning: Property StatHolder::bReplicates (SourceClass: ActorComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.135941052Z LogRep: Warning: Property StatHolder::bIsActive (SourceClass: ActorComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.136022272Z LogRep: Warning: Property StatHolder::UID (SourceClass: PersistenceComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.136474530Z LogRep: Warning: Property CraftingQueue::AutoScheduleRecipes (SourceClass: CraftingQueue) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.138199454Z ConanSandbox: Warning: AConanPlayerController::Possess - Calling BattlEye::PlayerPossessed(this)
+2026-08-15T11:27:31.139251140Z LogCategoryConanPlayerController: Display: AConanPlayerController::TeleportPlayerServer: teleporting BasePlayerChar_C_2147235847 to (-50390.3, 321319.5, -21312.4)
+2026-08-15T11:27:31.139584699Z ConanSandbox: Warning: AConanCharacter::EnableLoadingInvulnerability enabled for BasePlayerChar_C_2147235847
+2026-08-15T11:27:31.142350359Z [2026.08.15-11.27.31:062][547]LogRep: Warning: Property BP_ServerSettings_C::ServerRetirementTime (SourceClass: ServerSettings) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.142374549Z [2026.08.15-11.27.31:062][547]LogBlueprintUserMessages: [BaseGameMode_C_2147481092] STARTING LOGIN: A-1RH61DTWP7
+2026-08-15T11:27:31.142388559Z [2026.08.15-11.27.31:097][548]LogBlueprintUserMessages: [BaseGameMode_C_2147481092] FOUND 1 CHARACTERS
+2026-08-15T11:27:31.142404599Z [2026.08.15-11.27.31:097][548]Login: Display: [FunCombat_PlayerController_C_2147235906 None] UserCharacterList: Loading Character 0
+2026-08-15T11:27:31.142428439Z [2026.08.15-11.27.31:097][548]Login: Display: [FunCombat_PlayerController_C_2147235906 None] Creating ADHOC Player Start Translation: X=-50555.809 Y=321209.969 Z=-21130.000 Rotation: P=0.000000 Y=-85.786774 R=0.000000 Scale: X=1.000 Y=1.000 Z=1.000
+2026-08-15T11:27:31.142445809Z [2026.08.15-11.27.31:097][548]Login: Display: [FunCombat_PlayerController_C_2147235906 None] PreBeginPlay login completed.
+2026-08-15T11:27:31.142461469Z [2026.08.15-11.27.31:128][549]Login: Display: [FunCombat_PlayerController_C_2147235906 None] Could not find actor with UID: 108. Creating new actor for character.
+2026-08-15T11:27:31.142475859Z [2026.08.15-11.27.31:133][549]ConanSandbox: Display: Character ID 108 has name Kdandikk and guild ID 0.
+2026-08-15T11:27:31.142486759Z [2026.08.15-11.27.31:133][549]ConanSandbox: UCharacterMapMarkerComponent::OnDataLoaded (after migrations): Key = 'ConanSandbox' Count = 1
+2026-08-15T11:27:31.142497069Z [2026.08.15-11.27.31:133][549]ConanSandbox: UCharacterMapMarkerComponent::OnDataLoaded: Sending 1 discovered markers to client.
+2026-08-15T11:27:31.142507829Z [2026.08.15-11.27.31:133][549]ConanSandbox: UCharacterMapMarkerComponent::InitialMarkerUpdate_Discovered_Implementation: Chunk received - 1 incoming, 0 new, 1 duplicates. Stored under key = 'ConanSandbox', Target now has 1 IDs.
+2026-08-15T11:27:31.142518569Z [2026.08.15-11.27.31:133][549]ConanSandbox: UCharacterMapMarkerComponent::InitialMarkerUpdate_Discovered_Implementation: All chunks received. Stored 1 discovered marker IDs under key='ConanSandbox'.
+2026-08-15T11:27:31.142533449Z [2026.08.15-11.27.31:133][549]ConanSandbox: UCharacterMapMarkerComponent::SendInitialMarkerUpdateChunked: Added (1) discovered markers. 
+2026-08-15T11:27:31.142548799Z [2026.08.15-11.27.31:133][549]ConanSandbox: UCharacterMapMarkerComponent::InitialMarkerUpdate_PlayerMarkers_Implementation: Added (0) player markers.
+2026-08-15T11:27:31.142563669Z [2026.08.15-11.27.31:133][549]ConanSandbox: UCharacterMapMarkerComponent::InitialMarkerUpdate_DynamicMarkers_Implementation: Added (0) dynamic markers.
+2026-08-15T11:27:31.142577698Z [2026.08.15-11.27.31:133][549]ConanSandbox: UCharacterMapMarkerComponent::InitialMarkerUpdate_DeathMarkers_Implementation: Added (0) death markers.
+2026-08-15T11:27:31.142588758Z [2026.08.15-11.27.31:135][549]LogRep: Warning: Property BasePlayerChar_C::ShowDLCItemsInFeatMenu (SourceClass: ConanCharacter) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.142599208Z [2026.08.15-11.27.31:135][549]LogRep: Warning: Property StatHolder::bReplicates (SourceClass: ActorComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.142609718Z [2026.08.15-11.27.31:135][549]LogRep: Warning: Property StatHolder::bIsActive (SourceClass: ActorComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.142620668Z [2026.08.15-11.27.31:136][549]LogRep: Warning: Property StatHolder::UID (SourceClass: PersistenceComponent) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.142631258Z [2026.08.15-11.27.31:136][549]LogRep: Warning: Property CraftingQueue::AutoScheduleRecipes (SourceClass: CraftingQueue) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.142641758Z [2026.08.15-11.27.31:138][549]ConanSandbox: Warning: AConanPlayerController::Possess - Calling BattlEye::PlayerPossessed(this)
+2026-08-15T11:27:31.191722637Z [2026.08.15-11.27.31:139][549]LogCategoryCoLogRep: Warning: Property BP_NPC_Wildlife_Vulture_picking_C::ShowDLCItemsInFeatMenu (SourceClass: ConanCharacter) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.253017713Z nanPlayerController: Display: AConanPlayerController::TeleportPlayerServer: teleporting BasePlayerChar_C_2147235847 to (-50390.3, 321319.5, -21312.4)
+2026-08-15T11:27:31.253048123Z [2026.08.15-11.27.31:139][549]ConanSandbox: Warning: AConanCharacter::EnableLoadingInvulnerability enabled for BasePlayerChar_C_2147235847
+2026-08-15T11:27:31.253082452Z [2026.08.15-11.27.31:191][551]LogRep: Warning: Property BP_NPC_Wildlife_Vulture_picking_C::ShowDLCItemsInFeatMenu (SourceClass: ConanCharacter) was not registered in GetLifetimeReplicatedProps. This property will not be replicated. Use DISABLE_REPLICATED_PROPERTY if not replicating was intentional.
+2026-08-15T11:27:31.650407524Z 0118:err:virtual:map_view anon mmap error Cannot allocate memory, size 0x404000, unix_prot 0
+2026-08-15T11:27:31.650455724Z 0118:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 003f4000
+2026-08-15T11:27:31.651899979Z 0128:err:virtual:map_view anon mmap error Cannot allocate memory, size 0x20000, unix_prot 0x3
+2026-08-15T11:27:31.651924639Z 0128:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 00010000
+2026-08-15T11:27:31.656436283Z [2026.08.15-11.27.31:517][561]ConanSandbox: UCharacterMapMarkerComponent::ServerRequestInitialMarkerUpdate_Implementation:CharacterPersistenceComponent has done loading. Calling InitialMarkerUpdate.
+2026-08-15T11:27:31.656457813Z [2026.08.15-11.27.31:517][561]ConanSandbox: UCharacterMapMarkerComponent::SendInitialMarkerUpdateChunked: Added (1) discovered markers. 
+2026-08-15T11:27:33.917171383Z GUI: Display: C:\b\exiles\UE4\Source\ConanSandbox\Character\ConanPlayerController.cpp(10462): AConanPlayerController::BlockOnStreamingClient_Implementation: SetTeleportState(2), TeleportState=0
+2026-08-15T11:27:34.078665119Z [2026.08.15-11.27.33:917][634]GUI: Display: C:\b\exiles\UE4\Source\ConanSandbox\Character\ConanPlayerController.cpp(10462): AConanPlayerController::BlockOnStreamingClient_Implementation: SetTeleportState(2), TeleportState=0
+2026-08-15T11:27:34.609850702Z 0130:err:virtual:map_view anon mmap error Cannot allocate memory, size 0x89000, unix_prot 0x3
+2026-08-15T11:27:34.609912122Z 0130:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 00079000
+2026-08-15T11:27:35.893555577Z Streaming: Display: Waiting for streaming completed (teleport, unload)
+2026-08-15T11:27:35.897179804Z [2026.08.15-11.27.35:893][694]Streaming: Display: Waiting for streaming completed (teleport, unload)
+2026-08-15T11:27:35.926915420Z Streaming: Display: Waiting for streaming completed (teleport, load)
+2026-08-15T11:27:35.959992545Z Streaming: Display: Waiting for streaming completed (teleport): Done.
+2026-08-15T11:27:35.960048514Z GUI: Display: C:\b\exiles\UE4\Source\ConanSandbox\Character\ConanPlayerController.cpp(9177): AConanPlayerController::HandleTeleportStreamingDone: SetTeleportState(0), TeleportState=2
+2026-08-15T11:27:36.060813872Z 0130:err:virtual:map_view anon mmap error Cannot allocate memory, size 0x49000, unix_prot 0x3
+2026-08-15T11:27:36.060864592Z 0130:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 00039000
+2026-08-15T11:27:36.106547652Z [2026.08.15-11.27.35:926][695]Streaming: Display: Waiting for streaming completed (teleport, load)
+2026-08-15T11:27:36.106571522Z [2026.08.15-11.27.35:959][696]Streaming: Display: Waiting for streaming completed (teleport): Done.
+2026-08-15T11:27:36.106585602Z [2026.08.15-11.27.35:960][696]GUI: Display: C:\b\exiles\UE4\Source\ConanSandbox\Character\ConanPlayerController.cpp(9177): AConanPlayerController::HandleTeleportStreamingDone: SetTeleportState(0), TeleportState=2
+2026-08-15T11:27:37.113472324Z 0130:err:virtual:map_view anon mmap error Cannot allocate memory, size 0xc7000, unix_prot 0x3
+2026-08-15T11:27:37.113526723Z 0130:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 000b7000
+2026-08-15T11:27:37.344442007Z 0128:err:virtual:map_view anon mmap error Cannot allocate memory, size 0x2b000, unix_prot 0x3
+2026-08-15T11:27:37.344480346Z 0128:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 0001b000
+2026-08-15T11:27:37.344925325Z 0128:err:virtual:map_view anon mmap error Cannot allocate memory, size 0x2b000, unix_prot 0x3
+2026-08-15T11:27:37.344947855Z 0128:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 0001b000
+2026-08-15T11:27:37.344958365Z 0118:err:virtual:map_view anon mmap error Cannot allocate memory, size 0x19000, unix_prot 0x3
+2026-08-15T11:27:37.344967735Z 0118:err:virtual:allocate_virtual_memory out of memory for allocation, base (nil) size 00009000
+2026-08-15T11:27:37.345117934Z LogMemory: Warning: Freeing 33554432 bytes (32.0 MiB) from backup pool to handle out of memory.
+2026-08-15T11:27:37.345141754Z LogMemory: Warning: MemoryStats:
+2026-08-15T11:27:37.345152164Z  AvailablePhysical 3902959616 (3.63 GiB)
+2026-08-15T11:27:37.345166624Z   AvailableVirtual 3902959616 (3.63 GiB)
+2026-08-15T11:27:37.345177314Z       UsedPhysical 9826918400 (9.15 GiB)
+2026-08-15T11:27:37.345187894Z   PeakUsedPhysical 9830318080 (9.16 GiB)
+2026-08-15T11:27:37.345199644Z        UsedVirtual 9809715200 (9.14 GiB)
+2026-08-15T11:27:37.345208664Z    PeakUsedVirtual 9809715200 (9.14 GiB)
+2026-08-15T11:27:37.345218074Z LogWindows: Error: appError called: Fatal error: [File:C:\b\exiles\Engine\Source\Runtime\Core\Private\GenericPlatform\GenericPlatformMemory.cpp] [Line: 263] 
+2026-08-15T11:27:37.345227094Z Ran out of memory allocating 110592 (0.1 MiB) bytes with alignment 0. Last error msg: Not enough memory..
+2026-08-15T11:27:37.345235614Z 
+2026-08-15T11:27:37.345244084Z 
+2026-08-15T11:27:37.345255524Z 
+2026-08-15T11:27:37.351775941Z [2026.08.15-11.27.37:345][738]LogMemory: Warning: Freeing 33554432 bytes (32.0 MiB) from backup pool to handle out of memory.
+2026-08-15T11:27:37.351793741Z [2026.08.15-11.27.37:345][738]LogMemory: Warning: MemoryStats:
+2026-08-15T11:27:37.351804491Z  AvailablePhysical 3902959616 (3.63 GiB)
+2026-08-15T11:27:37.351816091Z   AvailableVirtual 3902959616 (3.63 GiB)
+2026-08-15T11:27:37.351826621Z       UsedPhysical 9826918400 (9.15 GiB)
+2026-08-15T11:27:37.351836931Z   PeakUsedPhysical 9830318080 (9.16 GiB)
+2026-08-15T11:27:37.351861311Z        UsedVirtual 9809715200 (9.14 GiB)
+2026-08-15T11:27:37.351878711Z    PeakUsedVirtual 9809715200 (9.14 GiB)
+2026-08-15T11:27:37.351890691Z [2026.08.15-11.27.37:345][738]Allocator Stats for binned2 are not in this build set UE_MB2_ALLOCATOR_STATS 1 in MallocBinned2.cpp
+2026-08-15T11:27:37.351903900Z [2026.08.15-11.27.37:345][738]LogWindows: Error: appError called: Fatal error: [File:C:\b\exiles\Engine\Source\Runtime\Core\Private\GenericPlatform\GenericPlatformMemory.cpp] [Line: 263] 
+2026-08-15T11:27:37.351920910Z Ran out of memory allocating 110592 (0.1 MiB) bytes with alignment 0. Last error msg: Not enough memory..
+2026-08-15T11:27:37.351937230Z 
+2026-08-15T11:27:37.351953210Z 
+2026-08-15T11:27:37.351968810Z 
+2026-08-15T11:27:37.351984040Z [2026.08.15-11.27.37:345][738]LogWindows: Windows GetLastError: Success. (0)
+2026-08-15T11:27:37.392488959Z 011c:err:virtual:map_pe_header mmap error Cannot allocate memory, range 0x6ffff8ed0000-0x6ffff8ed1000
+2026-08-15T11:27:37.430411897Z [2026.08.15-11.27.37:426][738]Log file closed, 08/15/26 13:27:37

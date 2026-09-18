@@ -1,0 +1,107 @@
+services:
+  conanexiles:
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+    cap_drop:
+      - ALL
+    deploy:
+      resources:
+        limits:
+          cpus: '6'
+          memory: 16384M
+    environment:
+      GAME_INSTANCE_NAME: DakaraConan
+      GAME_MOD_IDS: ''
+      GAME_SERVER_NAME: Dakara Conan Exiles Server
+      GAME_SERVER_PASSWORD: kokos
+      GAME_UE5: 'true'
+      GAME_UPDATE: 'false'
+      GAME_UPDATE_MODS: 'false'
+      SERVER_ADDITIONAL_PARAMETER: '-AdminPassword=kokos -multihome=0.0.0.0 -RconEnabled=True -RconPassword=kokos -RconPort=25575'
+      TZ: Europe/Berlin
+    group_add:
+      - 568
+    image: melle2/conanexiles-ds:latest
+    platform: linux/amd64
+    ports:
+      - mode: ingress
+        protocol: udp
+        published: 7777
+        target: 7777
+      - mode: ingress
+        protocol: udp
+        published: 7778
+        target: 7778
+      - mode: ingress
+        protocol: udp
+        published: 27015
+        target: 27015
+      - mode: ingress
+        protocol: tcp
+        published: 25575
+        target: 25575
+    privileged: False
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges=true
+    stdin_open: False
+    tty: False
+    volumes:
+      - bind:
+          create_host_path: False
+          propagation: rprivate
+        read_only: False
+        source: /mnt/ssd-data1/conanexiles-server/game
+        target: /conanexiles
+        type: bind
+      - bind:
+          create_host_path: False
+          propagation: rprivate
+        read_only: False
+        source: /mnt/ssd-data1/conanexiles-server/config
+        target: /conanexiles_config
+        type: bind
+volumes: {}
+x-action-required: False
+x-notes: >
+  # Conan Exiles Dedicated Server (melle2)
+
+
+  ## Security
+
+
+  **Read the following security precautions to ensure that you wish to continue
+  using this application.**
+
+
+  ---
+
+
+  ### Container: [conanexiles]
+
+
+  #### Running user/group(s)
+
+
+  - User: unknown
+
+  - Group: unknown
+
+  - Supplementary Groups: apps
+
+
+  ---
+
+
+  ## Bug Reports and Feature Requests
+
+
+  If you find a bug in this app or have an idea for a new feature, please file
+  an issue at
+
+  https://github.com/truenas/apps
+x-portals: []
