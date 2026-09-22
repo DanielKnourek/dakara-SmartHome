@@ -20,17 +20,17 @@
             }
           },
           {
-            "id": "be50e95d241fa8cd",
+            "id": "def93a1897ddd78d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Dakara Tasks/write Docs v2 - Conan Exiles server/write Docs v2 - Conan Exiles server.md",
+                "file": "Dakara Tasks/write Docs v2 - Zerotier ha-addon/write Docs v2 - Zerotier ha-addon.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "write Docs v2 - Conan Exiles server"
+              "title": "write Docs v2 - Zerotier ha-addon"
             }
           }
         ],
@@ -192,26 +192,28 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "be50e95d241fa8cd",
+  "active": "def93a1897ddd78d",
   "lastOpenFiles": [
+    "Dakara Tasks/write Docs v2 - Zerotier ha-addon/_Attachments/ha-addons-deployment.env.yaml",
+    "Dakara Tasks/write Docs v2 - Zerotier ha-addon/write Docs v2 - Zerotier ha-addon.md",
+    "Dakara Tasks/write Docs v2 - Zerotier ha-addon/_Attachments/kazetko_monitor.py",
+    "Dakara Tasks/write Docs v2 - Conan Exiles server/write Docs v2 - Conan Exiles server.md",
+    "Dakara Tasks/write Docs v2 - Zerotier ha-addon/monitor.py",
+    "Dakara Tasks/write Docs v2 - Zerotier ha-addon/ha-addons-deployment.yaml",
+    "Dakara Tasks/write Docs v2 - Zerotier ha-addon/_Attachments/ha-addons-deployment.yaml",
+    "Dakara Tasks/write Docs v2 - Zerotier ha-addon/_Attachments/monitor.py",
+    "Dakara Tasks/write Docs v2 - Zerotier ha-addon/_Attachments/zerotier-managed-routes.png",
+    "Dakara Tasks/write Docs v2 - Zerotier ha-addon/_Attachments",
+    "Dakara Tasks/write Docs v2 - Zerotier ha-addon",
     "Dakara Tasks/write Docs v2 - Conan Exiles server/out3.log",
     "Dakara Tasks/write Docs v2 - Conan Exiles server/out2.log",
     "Dakara Tasks/write Docs v2 - Conan Exiles server/out2log",
-    "Dakara Tasks/write Docs v2 - Conan Exiles server/write Docs v2 - Conan Exiles server.md",
-    "Dakara Tasks/write Docs v2 - Conan Exiles server/out.log",
     "Dakara Tasks/write Docs v2 - Project Zomboid server/write Docs v2 - Project Zomboid server.md",
-    "Dakara Tasks/write Docs v2 - Conan Exiles server/conanexiles-deployment.yaml",
-    "Dakara Tasks/write Docs v2 - Conan Exiles server",
-    "Dakara Tasks/write Docs v2 - Project Zomboid server/server.log",
     "zomboid_README.MD",
     "README.MD",
     "Dakara Tasks/write Docs v2 - Custom App script/write Docs v2 - Custom App script.md",
     "Dakara Tasks/write Docs v2.md",
     "Dakara Tasks/write Docs v2 - TailscaleVPN/write Docs v2 - TailscaleVPN.md",
-    "Dakara Tasks/write Docs v2 - Project Zomboid server/projectzomboid-deployment.yaml",
-    "Dakara Tasks/write Docs v2 - Project Zomboid server",
-    "Dakara Tasks/write Docs v2 - TailscaleVPN/tailscale-deployment.env.yaml",
-    "Dakara Tasks/write Docs v2 - TailscaleVPN/tailscale-deployment.yaml",
     "Dakara Tasks/write Docs v2 - public access/write Docs v2 - public access.md",
     "Dakara Tasks/write Docs v2 - Factorio server/write Docs v2 - Factorio server.md",
     "Dakara Tasks/write Docs v2 - oracle tunnel/write Docs v2 - oracle tunnel.md",
@@ -229,7 +231,6 @@
     "playitgg-deployment.yaml.md",
     "Dakara Tasks/Notes for BProj.md",
     "Dakara Tasks/Výpisky k BProj/Výpisky k BProj.md",
-    "Dakara Tasks/BProj - (Second) First Contact.md",
     "Dakara Tasks/write Docs v2 - All jellyfin mediaserver/_Attachments/Pasted image 20260107022229.png",
     "Dakara Tasks/write Docs v2 - HomeAssistant/_Attachments/conf-onboarding-zigbee2mqtt.png",
     "Dakara Tasks/write Docs v2 - HomeAssistant/_Attachments/Screen Shot 2026-01-04 at 22.59.31.png",
@@ -239,7 +240,6 @@
     "Dakara Tasks/_Attachments/Pasted image 20250816183343.png",
     "Dakara Tasks/_Attachments/Pasted image 20250816183316.png",
     "Dakara Tasks/write Docs - Nextcloud setup/_Attachments/conf-app-nextcloud-external-storage.png",
-    "Dakara Tasks/write Docs - Nextcloud setup/_Attachments/conf-app-nextcloud-lldap-4.png",
     "Untitled.canvas",
     "Dakara Tasks/Untitled.canvas"
   ]

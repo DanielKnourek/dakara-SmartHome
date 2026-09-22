@@ -1,4 +1,5 @@
----"\r\"\\r\\\"\\\\r\\\\\\\"\\\\\\\\rcreated\\\\\\\"\\\"\"": 2024-01-17T18:21
+---
+"\r\"\\r\\\"\\\\r\\\\\\\"\\\\\\\\rcreated\\\\\\\"\\\"\"": 2024-01-17T18:21
 updated: 2024-01-17T18:42
 tags:
   - task
@@ -353,6 +354,7 @@ services:
 ![[ha-addons-deployment.yaml]]
 - make sure that `ha-addons-deployment.yaml` file exists and has correct values
 ```sh
+- *(Note: For the upgraded version with ZeroTier offsite monitoring, see [[Dakara Tasks/write Docs v2 - Zerotier ha-addon/write Docs v2 - Zerotier ha-addon.md|write Docs v2 - Zerotier ha-addon]])*
 sudo touch /mnt/ssd-data0/app-data/mosquitto/deployment.yaml
 sudo chmod 660 /mnt/ssd-data0/app-data/mosquitto/deployment.yaml
 

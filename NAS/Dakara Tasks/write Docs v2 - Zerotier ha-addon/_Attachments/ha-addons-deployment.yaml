@@ -1,0 +1,277 @@
+configs:
+  mosquitto.conf:
+    content: |
+      # Changes in this file will be lost at the next restart
+      # Use /mosquitto/config_includes directory for additional configuration
+      listener 1883
+
+      log_dest stdout
+      allow_anonymous false
+
+      persistence true
+      persistence_location /mosquitto/data
+      autosave_interval 1800
+
+      include_dir /mosquitto/config_includes
+networks:
+  proxy:
+    external: True
+  addons:
+    external: True
+services:
+  mosquitto:
+    labels:
+      traefik.enable: 'true'
+      traefik.docker.network: "proxy"
+      traefik.http.routers.mqtt.rule: "Host(`mqtt.dakara.stream`)"
+      traefik.http.services.mqtt.loadbalancer.server.port: 30065
+    cap_drop:
+      - ALL
+    configs:
+      - source: mosquitto.conf
+        target: /mosquitto/config/mosquitto.conf
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 4096M
+    environment:
+      GID: '568'
+      GROUP_ID: '568'
+      NVIDIA_VISIBLE_DEVICES: void
+      PGID: '568'
+      PUID: '568'
+      TZ: Europe/Prague
+      UID: '568'
+      UMASK: '002'
+      UMASK_SET: '002'
+      USER_ID: '568'
+    expose:
+      - 8081/tcp
+    group_add:
+      - 568
+    healthcheck:
+      interval: 30s
+      retries: 5
+      start_interval: 2s
+      start_period: 15s
+      test: pidof mosquitto
+      timeout: 5s
+    image: eclipse-mosquitto:2.0.22
+    platform: linux/amd64
+    ports:
+      - mode: ingress
+        protocol: tcp
+        published: 1883
+        target: 1883
+    privileged: False
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges=true
+    stdin_open: False
+    tty: False
+    user: '568:568'
+    volumes:
+      - bind:
+          create_host_path: False
+          propagation: rprivate
+        read_only: False
+        source: /mnt/ssd-data0/app-data/mosquitto/config
+        target: /mosquitto/config_includes
+        type: bind
+      - bind:
+          create_host_path: False
+          propagation: rprivate
+        read_only: False
+        source: /mnt/ssd-data0/app-data/mosquitto/data
+        target: /mosquitto/data
+        type: bind
+    networks:
+      - default
+      - addons
+
+  zigbee2mqtt:
+    labels:
+      traefik.enable: 'true'
+      traefik.docker.network: "proxy"
+      traefik.http.routers.zigbee2mqtt.rule: "Host(`zigbee2mqtt.dakara.stream`)"
+      traefik.http.services.zigbee2mqtt.loadbalancer.server.port: 30065
+    cap_add:
+      - NET_BIND_SERVICE
+    cap_drop:
+      - ALL
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 4096M
+    devices:
+      - >-
+        /dev/serial/by-id/usb-Texas_Instruments_TI_CC2531_USB_CDC___0X00124B001CD4EA72-if00:/dev/ttyACM0
+    environment:
+      GID: '568'
+      GROUP_ID: '568'
+      NVIDIA_VISIBLE_DEVICES: void
+      PGID: '568'
+      PUID: '568'
+      TZ: Europe/Prague
+      UID: '568'
+      UMASK: '002'
+      UMASK_SET: '002'
+      USER_ID: '568'
+      Z2M_ONBOARD_URL: http://0.0.0.0:30065
+      ZIGBEE2MQTT_CONFIG_FRONTEND_ENABLED: 'true'
+      ZIGBEE2MQTT_CONFIG_FRONTEND_AUTH_TOKEN: "op://Private/dakara ZigBee2MQTT/password"
+      ZIGBEE2MQTT_CONFIG_FRONTEND_HOST: 0.0.0.0
+      ZIGBEE2MQTT_CONFIG_FRONTEND_PORT: '30065'
+      ZIGBEE2MQTT_CONFIG_MQTT_BASE_TOPIC: zigbee2mqtt
+      ZIGBEE2MQTT_CONFIG_MQTT_PASSWORD: op://Private/dakara mosquitto/password
+      ZIGBEE2MQTT_CONFIG_MQTT_SERVER: mqtt://mosquitto:1883
+      ZIGBEE2MQTT_CONFIG_MQTT_USER: mqtt_user
+      ZIGBEE2MQTT_CONFIG_SERIAL_ADAPTER: zstack
+      ZIGBEE2MQTT_CONFIG_SERIAL_PORT: >-
+        /dev/ttyACM0
+      ZIGBEE2MQTT_DATA: /app/data
+    group_add:
+      - 20
+      - 568
+    healthcheck:
+      interval: 30s
+      retries: 5
+      start_interval: 2s
+      start_period: 15s
+      test:
+        - CMD
+        - wget
+        - '--quiet'
+        - '--spider'
+        - http://127.0.0.1:30065/
+      timeout: 5s
+    image: koenkk/zigbee2mqtt:2.7.2
+    platform: linux/amd64
+    ports:
+      - mode: ingress
+        protocol: tcp
+        published: 30065
+        target: 30065
+    privileged: False
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges=true
+    stdin_open: False
+    tty: False
+    user: '568:568'
+    volumes:
+      - bind:
+          create_host_path: False
+          propagation: rprivate
+        read_only: False
+        source: /mnt/ssd-data0/app-data/zigbee2mqtt/data
+        target: /app/data
+        type: bind
+      - bind:
+          create_host_path: False
+          propagation: rprivate
+        read_only: True
+        source: /run/udev
+        target: /run/udev
+        type: bind
+    networks:
+      - default
+      - proxy
+      - addons
+
+  zerotier:
+    image: zerotier/zerotier:latest
+    container_name: ha-addons-zerotier
+    cap_add:
+      - NET_ADMIN
+      - SYS_ADMIN
+    devices:
+      - /dev/net/tun
+    environment:
+      ZT_NETWORK_ID: "op://Kazetko/nbkr5ngsxfotdwdxvitzaloeoy/zerotier KazetkoNetwork id"
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        mkdir -p /var/lib/zerotier-one/networks.d
+        if [ -n "$$ZT_NETWORK_ID" ]; then
+          touch "/var/lib/zerotier-one/networks.d/$${ZT_NETWORK_ID}.conf"
+        fi
+        exec zerotier-one
+    volumes:
+      - bind:
+          create_host_path: False
+          propagation: rprivate
+        read_only: False
+        source: /mnt/ssd-data0/app-data/home-assistant/kazetko-monitor/zerotier-data
+        target: /var/lib/zerotier-one
+        type: bind
+    restart: unless-stopped
+    networks:
+      - default
+      - addons
+
+  zt-monitor:
+    image: python:3.12-alpine
+    container_name: ha-addons-zt-monitor
+    restart: unless-stopped
+    network_mode: "service:zerotier"
+    depends_on:
+      - zerotier
+      - mosquitto
+    environment:
+      MQTT_BROKER: mosquitto
+      MQTT_PORT: "1883"
+      MQTT_USER: mqtt_user
+      MQTT_PASSWORD: "op://Private/dakara mosquitto/password"
+      CHECK_INTERVAL: "60"
+      DEVICE_NAME: "Kazetko Business Network Monitor"
+
+      # Target 1: Restaurace
+      TARGET_RESTAURACE_NAME: "Restaurace"
+      TARGET_RESTAURACE_IP: "10.0.0.7"
+      TARGET_RESTAURACE_PORT: "445"
+      TARGET_RESTAURACE_SHARE: "d"
+      TARGET_RESTAURACE_USER: "op://Kazetko/Kazetko - RESTAURACE/username"
+      TARGET_RESTAURACE_PASS: "op://Kazetko/Kazetko - RESTAURACE/password"
+
+      # Target 2: Salonek
+      TARGET_SALONEK_NAME: "Salonek"
+      TARGET_SALONEK_IP: "10.0.0.8"
+      TARGET_SALONEK_PORT: "445"
+      TARGET_SALONEK_SHARE: "d"
+      TARGET_SALONEK_USER: "op://Kazetko/Kazetko - Salonek/username"
+      TARGET_SALONEK_PASS: "op://Kazetko/Kazetko - Salonek/password"
+
+      # Target 3: Kancelář
+      TARGET_KANCELAR_NAME: "Kancelář"
+      TARGET_KANCELAR_IP: "10.0.0.4"
+      TARGET_KANCELAR_PORT: "445"
+      TARGET_KANCELAR_SHARE: "d"
+      TARGET_KANCELAR_USER: "op://Kazetko/nbkr5ngsxfotdwdxvitzaloeoy/username"
+      TARGET_KANCELAR_PASS: "op://Kazetko/nbkr5ngsxfotdwdxvitzaloeoy/password"
+    volumes:
+      - bind:
+          create_host_path: False
+          propagation: rprivate
+        read_only: True
+        source: /mnt/ssd-data0/app-data/home-assistant/kazetko-monitor/scripts
+        target: /scripts
+        type: bind
+    command: >-
+      sh -c "pip install --no-cache-dir paho-mqtt smbprotocol && python /scripts/kazetko_monitor.py"
+
+volumes: {}
+x-portals:
+  - host: zigbee2mqtt.dakara.stream
+    name: Open ZigBee2MQTT
+    path: /
+    port: 443
+    scheme: https
+  - host: 0.0.0.0
+    name: Z2M local
+    path: /
+    port: 30103
+    scheme: http
