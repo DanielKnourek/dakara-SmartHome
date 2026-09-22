@@ -216,7 +216,7 @@ trigger:
       - binary_sensor.kazetko_kancelar_smb_share
     to: "off"
     for:
-      minutes: 3
+      minutes: 10
 condition: []
 action:
   - service: notify.notify

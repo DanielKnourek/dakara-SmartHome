@@ -16,6 +16,7 @@ import json
 import uuid
 import socket
 import logging
+import unicodedata
 import paho.mqtt.client as mqtt
 
 # Logging setup
@@ -38,7 +39,8 @@ TOPIC_BASE = "homeassistant"
 AVAILABILITY_TOPIC = f"{TOPIC_BASE}/sensor/{DEVICE_ID}/status"
 
 def slugify(text: str) -> str:
-    """Convert text to a safe slug for MQTT topics and HA object IDs."""
+    """Convert text to a safe ASCII slug for MQTT topics and HA object IDs."""
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("utf-8")
     text = re.sub(r"[^\w\s-]", "", text).strip().lower()
     return re.sub(r"[-\s]+", "_", text)
 
@@ -143,22 +145,18 @@ def check_tcp_port(ip: str, port: int = 445, timeout: float = 2.5):
     except (socket.timeout, socket.error, ConnectionRefusedError, OSError):
         return False, None
 
-def check_smb_share(ip: str, share: str, user: str, password: str, timeout: int = 4):
+def check_smb_share(ip: str, share: str, user: str, password: str, timeout: int = 5):
     """
-    Checks SMB shared folder access using smbprotocol.
-    Verifies authentication and TreeConnect to \\\\ip\\share.
+    Checks SMB shared folder access using smbclient (from smbprotocol).
+    Verifies authentication and share access to \\\\ip\\share.
     Returns: (success: bool, status_message: str)
     """
     if not password:
         return True, "Port OK (No SMB Password configured)"
 
     try:
-        from smbprotocol.connection import Connection
-        from smbprotocol.session import Session
-        from smbprotocol.tree import TreeConnect
+        import smbclient
 
-        client_guid = uuid.uuid4()
-        conn = Connection(client_guid, ip, 445)
         domain = ""
         actual_user = user
         if "\\" in user:
@@ -167,21 +165,22 @@ def check_smb_share(ip: str, share: str, user: str, password: str, timeout: int 
             actual_user, domain = user.split("@", 1)
 
         username_str = f"{domain}\\{actual_user}" if domain else actual_user
-        session = Session(conn, username=username_str, password=password)
-        session.connect()
 
-        # Connect to share (e.g. \\10.0.0.7\d)
+        # Register SMB session with credentials
+        smbclient.register_session(
+            server=ip,
+            username=username_str,
+            password=password,
+            port=445,
+            connection_timeout=timeout
+        )
+
+        # Test share access by listing root of share
         share_path = f"\\\\{ip}\\{share}"
-        tree = TreeConnect(session, share_path)
-        tree.connect()
+        _ = smbclient.listdir(share_path)
 
-        # Cleanup
-        tree.disconnect()
-        session.disconnect()
-        conn.disconnect()
         return True, "Mounted & Verified OK"
     except ImportError:
-        # Fallback if smbprotocol not installed yet
         return True, "Port 445 Open (smbprotocol package not loaded)"
     except Exception as e:
         err_msg = str(e)
@@ -264,19 +263,26 @@ def main():
     for t in targets:
         logging.info(f" - {t['name']} @ {t['ip']}:{t['port']} (Share: \\\\{t['ip']}\\{t['share']})")
 
-    client = mqtt.Client(client_id=f"{DEVICE_ID}_probe", protocol=mqtt.MQTTv311)
+    try:
+        client = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id=f"{DEVICE_ID}_probe")
+    except AttributeError:
+        client = mqtt.Client(client_id=f"{DEVICE_ID}_probe", protocol=mqtt.MQTTv311)
     if MQTT_USER and MQTT_PASSWORD:
         client.username_pw_set(MQTT_USER, MQTT_PASSWORD)
 
     client.will_set(AVAILABILITY_TOPIC, payload="offline", retain=True, qos=1)
 
-    def on_connect(c, userdata, flags, rc):
-        if rc == 0:
+    def on_connect(c, userdata, flags, *args, **kwargs):
+        # In paho-mqtt v1: (c, userdata, flags, rc)
+        # In paho-mqtt v2: (c, userdata, flags, reason_code, properties)
+        rc = args[0] if args else 0
+        is_success = (rc == 0 or getattr(rc, "is_failure", False) is False)
+        if is_success:
             logging.info("Connected to MQTT broker successfully.")
             c.publish(AVAILABILITY_TOPIC, "online", retain=True, qos=1)
             publish_discovery(c, targets)
         else:
-            logging.error(f"MQTT connection failed with code {rc}")
+            logging.error(f"MQTT connection failed with code: {rc}")
 
     client.on_connect = on_connect
 

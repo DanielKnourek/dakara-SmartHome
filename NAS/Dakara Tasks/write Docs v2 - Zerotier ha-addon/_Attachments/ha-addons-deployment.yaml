@@ -208,6 +208,13 @@ services:
         source: /mnt/ssd-data0/app-data/home-assistant/kazetko-monitor/zerotier-data
         target: /var/lib/zerotier-one
         type: bind
+    healthcheck:
+      interval: 30s
+      retries: 5
+      start_interval: 2s
+      start_period: 15s
+      test: zerotier-cli status
+      timeout: 5s
     restart: unless-stopped
     networks:
       - default
@@ -226,7 +233,7 @@ services:
       MQTT_PORT: "1883"
       MQTT_USER: mqtt_user
       MQTT_PASSWORD: "op://Private/dakara mosquitto/password"
-      CHECK_INTERVAL: "60"
+      CHECK_INTERVAL: "300"
       DEVICE_NAME: "Kazetko Business Network Monitor"
 
       # Target 1: Restaurace
