@@ -3,5 +3,6 @@
   "enabledCssSnippets": [
     "image-zoom",
     "hide-empty-table-header"
-  ]
+  ],
+  "showRibbon": true
 }

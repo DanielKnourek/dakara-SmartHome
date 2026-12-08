@@ -151,14 +151,16 @@ services:
       traefik.http.routers.nextcloud.rule: "Host(`archive.dakara.stream`) || Host(`archive.public.dakara.stream`)"
       traefik.http.services.nextcloud.loadbalancer.server.port: '80'
     build:
-      dockerfile_inline: >
+      dockerfile_inline: |
         FROM nextcloud:32.0.3
 
-        RUN apt update || { echo 'Failed to update apt cache. Exiting...'; exit
-        1; }
-        
-        RUN apt install -y --no-install-recommends ffmpeg || { echo 'Failed to
-        install [ffmpeg]. Exiting...'; exit 1; }
+        RUN apt-get update && apt-get install -y --no-install-recommends \
+            ffmpeg \
+            smbclient \
+            libsmbclient-dev \
+            && pecl install smbclient \
+            && docker-php-ext-enable smbclient \
+            && rm -rf /var/lib/apt/lists/*
       tags:
         - >-
           ix-nextcloud:32.0.3_fd53af28a2239d258a264acca185f6fd0671bc71b7fe731ff9844a66d0b54f6d
