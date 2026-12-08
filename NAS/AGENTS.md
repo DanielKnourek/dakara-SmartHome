@@ -7,9 +7,10 @@ Dakara SmartHome is a self-hosted infrastructure project running on **TrueNAS Sc
 
 ## Core Infrastructure
 - **Host OS:** TrueNAS Scale (Goldeye 25.10.1).
+- **Hypervisor:** KVM (Kernel-based Virtual Machine) + QEMU + libvirt (for VMs like Windows 11 POHODA).
 - **Containerization:** Docker Compose (deployed via TrueNAS "Custom App" API).
 - **Deployment Tooling:** A custom CLI tool `deploy_app.py` / `deploy_app.sh` interacts with the TrueNAS middleware (`midclt`) to deploy apps, update configurations, and manage UI metadata (like icons).
-- **Storage:** App data is centralized in `/mnt/ssd-data0/app-data/`.
+- **Storage:** App data is centralized in `/mnt/ssd-data0/app-data/`. VM disks in `/mnt/ssd-data0/vm-data/`.
 - **Networking:**
     - **Reverse Proxy:** Traefik v3.6 (handles ingress and SSL).
     - **SSL/Certs:** Let's Encrypt via Cloudflare DNS-01 challenge.
@@ -22,7 +23,7 @@ Dakara SmartHome is a self-hosted infrastructure project running on **TrueNAS Sc
 - **CPU:** AMD Ryzen 5 5600 (6-Core Processor)
 - **RAM:** 32GB (31.3 GiB available)
 - **Storage Pools:**
-    - `ssd-data0`: ~180GB (ZFS Mirror/Single? - for Applications)
+    - `ssd-data0`: ~180GB (ZFS - for Applications & VM zvols)
         - Key Datasets: `app-data`, `vm-data`
     - `ssd-data1`: ~190GB (ZFS - for Game Servers & Misc)
         - Key Datasets: Minecraft servers, Conan Exiles server
@@ -38,6 +39,7 @@ Dakara SmartHome is a self-hosted infrastructure project running on **TrueNAS Sc
 - **LLDAP:** Lightweight LDAP for unified authentication.
 - **Playit.gg:** Used for tunneling (likely for Minecraft or cases where CGNAT/Port Forwarding is an issue).
 - **Heimdall:** Web dashboard for all services.
+- **Windows 11 VM (POHODA):** Accounting software VM with auto-shutdown on idle and REST-triggered startup.
 
 ## Critical Paths & Files
 - **App Data Root:** `/mnt/ssd-data0/app-data/`
@@ -50,6 +52,14 @@ Dakara SmartHome is a self-hosted infrastructure project running on **TrueNAS Sc
 2.  **Stability:** Moving away from the complexity of k3s to the simplicity of Compose on TrueNAS.
 3.  **UI Polish:** Managing custom app icons and metadata in the TrueNAS web interface using API calls.
 4.  **Networking Refinement:** Consolidating ingress via Traefik and handling redirects.
+
+## Critical Agent Operational Guidelines (WSL / VS Code File Writes)
+> [!IMPORTANT]
+> **File Writing Bug in VS Code Extension over WSL:**
+> The Antigravity VS Code extension when running in Remote-WSL creates staged diff buffers (`write_to_file` / `replace_file_content`) that lack an in-editor "Accept" button, resulting in 0-byte or uncommitted files on disk.
+>
+> **Mandatory Rule for Agents:**
+> ALWAYS write and edit files directly to disk via shell commands (`cat << 'EOF' > ...`, Python scripts, `sed -i`) using `run_command` instead of relying on IDE diff staging tools. This guarantees immediate disk persistence, prevents empty files, and avoids token waste.
 
 ## Common Workflows for AI Agents
 - **Deploying/Updating Apps:** Use the `deploy_app.py` script.
